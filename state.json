@@ -3174,7 +3174,8 @@
     "528b8a0e929ead6806a18586",
     "9387b2bdebc065a795e4ef5f",
     "e37d176d0fb4493adc9582d6",
-    "2db24b55bb42e7742adc4001"
+    "2db24b55bb42e7742adc4001",
+    "7ec506ebaedc29b777dfbba3"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6225,7 +6226,8 @@
     "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0MaZad6mkB47PvfmbzWjnQE8cyACEkUNHZAL8zkEM9hmvyZcuJ6yUJKTmktktgp19l",
     "https://www.facebook.com/dtkt.dtu/posts/pfbid02p3qVBkJBvYLMY6gMfXKBAS8eUhMjPfsv9UgaGKRfkShojHYZsftJdh2qLprnWVkvl",
     "https://www.facebook.com/dtkt.dtu/posts/pfbid02c1shgVnYiMkqY5hvfndbWsj5xCKnXQ6h9cc9Aa7sz2EorSprGtpFoLf8mANnpfnBl",
-    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0j3fdyiWGWz58jznciLMdAM5R6pXNXqd6BcEu366mtCdf65XEKtfW612tVGqHNobMl"
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0j3fdyiWGWz58jznciLMdAM5R6pXNXqd6BcEu366mtCdf65XEKtfW612tVGqHNobMl",
+    "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0wn357xGXDueQy8yW2oCxXy37bSLWCCfL4dYEjucX82LJpYFqkACXyaKERbaV4v5cl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -19793,7 +19795,13 @@
     "legacy-fp:70c1e23ca6449d7580595b67f514d989",
     "legacy-fp:5e8ad15fbe0489defe9f864fa11f6529",
     "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57",
-    "legacy-fp:6f3b22e6e52d25b56cc9851c9ec7b65c"
+    "legacy-fp:6f3b22e6e52d25b56cc9851c9ec7b65c",
+    "uid:7ec506ebaedc29b777dfbba3",
+    "url:7ec506ebaedc29b777dfbba35688b0a1",
+    "author-text:dai hoc duy tan:b0dc41347ac50b2e6318446593fe53ce",
+    "author-loose:dai hoc duy tan:4b34368ce1beaee3038243f4b2ee2015",
+    "author-firstline:dai hoc duy tan:fc6c574d182d1f862a57fd9a513d5688",
+    "author-image:dai hoc duy tan:b30964b59d43cd54e970435231768e3f"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -20916,24 +20924,10 @@
     "70c1e23ca6449d7580595b67f514d989",
     "5e8ad15fbe0489defe9f864fa11f6529",
     "a32c20a4e2c11e37fcb7f38c7afabd57",
-    "6f3b22e6e52d25b56cc9851c9ec7b65c"
+    "6f3b22e6e52d25b56cc9851c9ec7b65c",
+    "b0dc41347ac50b2e6318446593fe53ce"
   ],
   "records": [
-    {
-      "uid": "e8bac320147e0b12cf34c193",
-      "author": "DTU - Trường Khoa học Máy tính và Trí tuệ Nhân tạo",
-      "url": "https://www.facebook.com/truongkhoahocmaytinh/posts/pfbid02zYHPdwidi6UwRHQ4U8Y9yao92hjscsEPzaygJtrzW6bk5EaUQ6Ct9JW74nLGgLeAl",
-      "textHash": "2d093a606b4dcf6f6a1f0699",
-      "keys": [
-        "uid:e8bac320147e0b12cf34c193",
-        "url:e8bac320147e0b12cf34c19343a2debf",
-        "author-text:dtu - truong khoa hoc may tinh va tri tue nhan tao:2d093a606b4dcf6f6a1f0699d6e2a277",
-        "author-loose:dtu - truong khoa hoc may tinh va tri tue nhan tao:7eefe6788f8a86c032e5d3bd50276046",
-        "author-firstline:dtu - truong khoa hoc may tinh va tri tue nhan tao:9a7173bb24960132fcb9f02d5ed87ab5",
-        "author-image:dtu - truong khoa hoc may tinh va tri tue nhan tao:5bc2f6aa01caefdbb9c83834c6501ba3"
-      ],
-      "seenAt": "2026-07-23T10:40:57.008Z"
-    },
     {
       "uid": "e132397c94e77a47cf5bb934",
       "author": "Tuyển sinh Đại học Duy Tân",
@@ -95444,7 +95438,22 @@
         "author-image:duy tan university:28436b97508e0c7eb5f7fcaff129ec6b"
       ],
       "seenAt": "2026-11-28T14:41:33.292Z"
+    },
+    {
+      "uid": "7ec506ebaedc29b777dfbba3",
+      "author": "Đại học Duy Tân",
+      "url": "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0wn357xGXDueQy8yW2oCxXy37bSLWCCfL4dYEjucX82LJpYFqkACXyaKERbaV4v5cl",
+      "textHash": "b0dc41347ac50b2e63184465",
+      "keys": [
+        "uid:7ec506ebaedc29b777dfbba3",
+        "url:7ec506ebaedc29b777dfbba35688b0a1",
+        "author-text:dai hoc duy tan:b0dc41347ac50b2e6318446593fe53ce",
+        "author-loose:dai hoc duy tan:4b34368ce1beaee3038243f4b2ee2015",
+        "author-firstline:dai hoc duy tan:fc6c574d182d1f862a57fd9a513d5688",
+        "author-image:dai hoc duy tan:b30964b59d43cd54e970435231768e3f"
+      ],
+      "seenAt": "2026-11-29T02:41:26.649Z"
     }
   ],
-  "updatedAt": "2026-11-29T00:40:28.818Z"
+  "updatedAt": "2026-11-29T02:41:26.658Z"
 }
