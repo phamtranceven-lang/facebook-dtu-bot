@@ -3177,7 +3177,8 @@
     "2db24b55bb42e7742adc4001",
     "7ec506ebaedc29b777dfbba3",
     "37931e47bf565a923212bb48",
-    "b59b619f2a207b7c916ad981"
+    "b59b619f2a207b7c916ad981",
+    "ab4b2327691f00f6b3b750e8"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6231,7 +6232,8 @@
     "https://www.facebook.com/Duy.Tan.University/posts/pfbid0j3fdyiWGWz58jznciLMdAM5R6pXNXqd6BcEu366mtCdf65XEKtfW612tVGqHNobMl",
     "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0wn357xGXDueQy8yW2oCxXy37bSLWCCfL4dYEjucX82LJpYFqkACXyaKERbaV4v5cl",
     "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid032UqqLELUhTN3A3JvXmhiPwaiFZLK2KXpzYmpArgseirpNGMJHXs2M9kDmQdkj6gSl",
-    "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid02ZTtuR7m2cQYWMKWdQdCXE9xdTfFPWhYYE7w1TiYxseidVtARr1dtVpRHtz6VQsRAl"
+    "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid02ZTtuR7m2cQYWMKWdQdCXE9xdTfFPWhYYE7w1TiYxseidVtARr1dtVpRHtz6VQsRAl",
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid037YEtmj5Vgp7JJuBEmTK9TBMkLzGDSP4CBpmUPjE87PAbF3Jg9MS11WHGrJWxJ1Ll"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -12461,6 +12463,12 @@
     "author-loose:dai hoc duy tan:4b34368ce1beaee3038243f4b2ee2015",
     "author-firstline:dai hoc duy tan:fc6c574d182d1f862a57fd9a513d5688",
     "author-image:dai hoc duy tan:b30964b59d43cd54e970435231768e3f",
+    "author-text:dtu - truong dao tao quoc te:9b11bab6c9c1461712355b4bd644fc2a",
+    "author-loose:dtu - truong dao tao quoc te:8c909e13fac1d2c1051d1aa481cd8974",
+    "author-firstline:dtu - truong dao tao quoc te:d695861fe8e6b6a464baad3bd989133e",
+    "author-text:dtu - truong dao tao quoc te:4be11d39ce049a96f18c3e4753005065",
+    "author-loose:dtu - truong dao tao quoc te:68846e6d65aea1740c2d786d45394baf",
+    "author-firstline:dtu - truong dao tao quoc te:19fdbafde95e83a7fb25a0b3a1ff2d1f",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -15635,6 +15643,8 @@
     "uid:e37d176d0fb4493adc9582d6",
     "uid:2db24b55bb42e7742adc4001",
     "uid:7ec506ebaedc29b777dfbba3",
+    "uid:37931e47bf565a923212bb48",
+    "uid:b59b619f2a207b7c916ad981",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -18685,6 +18695,8 @@
     "url:e37d176d0fb4493adc9582d6261f5272",
     "url:2db24b55bb42e7742adc400170781490",
     "url:7ec506ebaedc29b777dfbba35688b0a1",
+    "url:37931e47bf565a923212bb4854b17f58",
+    "url:b59b619f2a207b7c916ad9811a330e9d",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -19807,16 +19819,14 @@
     "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57",
     "legacy-fp:6f3b22e6e52d25b56cc9851c9ec7b65c",
     "legacy-fp:b0dc41347ac50b2e6318446593fe53ce",
-    "uid:37931e47bf565a923212bb48",
-    "url:37931e47bf565a923212bb4854b17f58",
-    "author-text:dtu - truong dao tao quoc te:9b11bab6c9c1461712355b4bd644fc2a",
-    "author-loose:dtu - truong dao tao quoc te:8c909e13fac1d2c1051d1aa481cd8974",
-    "author-firstline:dtu - truong dao tao quoc te:d695861fe8e6b6a464baad3bd989133e",
-    "uid:b59b619f2a207b7c916ad981",
-    "url:b59b619f2a207b7c916ad9811a330e9d",
-    "author-text:dtu - truong dao tao quoc te:4be11d39ce049a96f18c3e4753005065",
-    "author-loose:dtu - truong dao tao quoc te:68846e6d65aea1740c2d786d45394baf",
-    "author-firstline:dtu - truong dao tao quoc te:19fdbafde95e83a7fb25a0b3a1ff2d1f"
+    "legacy-fp:9b11bab6c9c1461712355b4bd644fc2a",
+    "legacy-fp:4be11d39ce049a96f18c3e4753005065",
+    "uid:ab4b2327691f00f6b3b750e8",
+    "url:ab4b2327691f00f6b3b750e85961a071",
+    "author-text:duy tan university:2b474b005db8d2998a92ddf93e2aa3a2",
+    "author-loose:duy tan university:afb882ef5554b433b7d116ddd674c269",
+    "author-firstline:duy tan university:974628c85f3aefa35e85b06640b191fc",
+    "author-image:duy tan university:e8e119b69bb152885f3c7b1ed854d8e6"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -20942,24 +20952,10 @@
     "6f3b22e6e52d25b56cc9851c9ec7b65c",
     "b0dc41347ac50b2e6318446593fe53ce",
     "9b11bab6c9c1461712355b4bd644fc2a",
-    "4be11d39ce049a96f18c3e4753005065"
+    "4be11d39ce049a96f18c3e4753005065",
+    "2b474b005db8d2998a92ddf93e2aa3a2"
   ],
   "records": [
-    {
-      "uid": "495f287c56e89122369f48b1",
-      "author": "DTU - Trường Đào tạo Quốc tế",
-      "url": "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid02JEeA95FqoNXxgnrTaTPEDJKd1SipBDn8fPEWsUJSXEBmUvuEAbxJuAE1jrtiyxhil",
-      "textHash": "91c50a7a9c2c06188dacdbb2",
-      "keys": [
-        "uid:495f287c56e89122369f48b1",
-        "url:495f287c56e89122369f48b1aacc69e7",
-        "author-text:dtu - truong dao tao quoc te:91c50a7a9c2c06188dacdbb22dbf82aa",
-        "author-loose:dtu - truong dao tao quoc te:07356b4e1dfe95e2614a26f7a235e713",
-        "author-firstline:dtu - truong dao tao quoc te:c393b0b5e454fcd9bd34da1ba201942b",
-        "author-image:dtu - truong dao tao quoc te:f9fe5858fd21f73d30d958daf19912ce"
-      ],
-      "seenAt": "2026-07-23T12:41:49.710Z"
-    },
     {
       "uid": "8d7a0ecacc584b25d727f1aa",
       "author": "Tuyển sinh Đại học Duy Tân",
@@ -95468,7 +95464,22 @@
         "author-firstline:dtu - truong dao tao quoc te:19fdbafde95e83a7fb25a0b3a1ff2d1f"
       ],
       "seenAt": "2026-11-29T06:41:57.781Z"
+    },
+    {
+      "uid": "ab4b2327691f00f6b3b750e8",
+      "author": "Duy Tan University",
+      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid037YEtmj5Vgp7JJuBEmTK9TBMkLzGDSP4CBpmUPjE87PAbF3Jg9MS11WHGrJWxJ1Ll",
+      "textHash": "2b474b005db8d2998a92ddf9",
+      "keys": [
+        "uid:ab4b2327691f00f6b3b750e8",
+        "url:ab4b2327691f00f6b3b750e85961a071",
+        "author-text:duy tan university:2b474b005db8d2998a92ddf93e2aa3a2",
+        "author-loose:duy tan university:afb882ef5554b433b7d116ddd674c269",
+        "author-firstline:duy tan university:974628c85f3aefa35e85b06640b191fc",
+        "author-image:duy tan university:e8e119b69bb152885f3c7b1ed854d8e6"
+      ],
+      "seenAt": "2026-11-29T08:42:07.538Z"
     }
   ],
-  "updatedAt": "2026-11-29T06:41:57.788Z"
+  "updatedAt": "2026-11-29T08:42:07.544Z"
 }
