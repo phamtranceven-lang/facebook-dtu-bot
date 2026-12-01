@@ -12541,6 +12541,14 @@
     "author-loose:duy tan university:d98ea9d338d121914e8ff54e90320bed",
     "author-firstline:duy tan university:fa36490584ec40152950352da5b7ee4d",
     "author-image:duy tan university:29b5b37eebd2abe4ba2c2413f427a3d8",
+    "author-text:truong du lich - dai hoc duy tan:a679bbb4b141b778ef8b7431b450a553",
+    "author-loose:truong du lich - dai hoc duy tan:ccd31a38c8cc71c6cbb844f7ee49cd21",
+    "author-firstline:truong du lich - dai hoc duy tan:3d84bcf97b5959cae881ec417f31be7c",
+    "author-image:truong du lich - dai hoc duy tan:e50f7517ae632d90374f5202cbca41cf",
+    "author-text:tuyen sinh dai hoc duy tan:42d3c05e3a8d85811e2df9d1037d4c05",
+    "author-loose:tuyen sinh dai hoc duy tan:cd609c974d769ef0dcfffec892d3cc68",
+    "author-firstline:tuyen sinh dai hoc duy tan:fbd78d82c8b45d379f6879967e6e9e77",
+    "author-image:tuyen sinh dai hoc duy tan:c82e5e9c109a225ff2bc867566c6f1b2",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -15729,6 +15737,8 @@
     "uid:e7e6e1f3291b844fb009d7f1",
     "uid:6f04b432619499dbc6875992",
     "uid:1ef21a76ad3733f214c26b22",
+    "uid:26a9ada42bc405010e7555cc",
+    "uid:7659ad841eb8ea4211030264",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -18793,6 +18803,8 @@
     "url:e7e6e1f3291b844fb009d7f19cb09f20",
     "url:6f04b432619499dbc68759920579b696",
     "url:1ef21a76ad3733f214c26b22ea4689e0",
+    "url:26a9ada42bc405010e7555cc97d643ba",
+    "url:7659ad841eb8ea42110302647904062e",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -19929,18 +19941,8 @@
     "legacy-fp:82cdb72060fc90acadb711e960fa4970",
     "legacy-fp:bc8ea91943feb3dd606e73374182cb50",
     "legacy-fp:80cb8306d7661378fa42917049321e7b",
-    "uid:26a9ada42bc405010e7555cc",
-    "url:26a9ada42bc405010e7555cc97d643ba",
-    "author-text:truong du lich - dai hoc duy tan:a679bbb4b141b778ef8b7431b450a553",
-    "author-loose:truong du lich - dai hoc duy tan:ccd31a38c8cc71c6cbb844f7ee49cd21",
-    "author-firstline:truong du lich - dai hoc duy tan:3d84bcf97b5959cae881ec417f31be7c",
-    "author-image:truong du lich - dai hoc duy tan:e50f7517ae632d90374f5202cbca41cf",
-    "uid:7659ad841eb8ea4211030264",
-    "url:7659ad841eb8ea42110302647904062e",
-    "author-text:tuyen sinh dai hoc duy tan:42d3c05e3a8d85811e2df9d1037d4c05",
-    "author-loose:tuyen sinh dai hoc duy tan:cd609c974d769ef0dcfffec892d3cc68",
-    "author-firstline:tuyen sinh dai hoc duy tan:fbd78d82c8b45d379f6879967e6e9e77",
-    "author-image:tuyen sinh dai hoc duy tan:c82e5e9c109a225ff2bc867566c6f1b2"
+    "legacy-fp:a679bbb4b141b778ef8b7431b450a553",
+    "legacy-fp:42d3c05e3a8d85811e2df9d1037d4c05"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -95606,5 +95608,5 @@
       "seenAt": "2026-12-01T06:41:02.304Z"
     }
   ],
-  "updatedAt": "2026-12-01T06:41:02.310Z"
+  "updatedAt": "2026-12-01T08:40:47.932Z"
 }
