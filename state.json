@@ -3225,7 +3225,9 @@
     "e886b0b6860a74838ca1465b",
     "ffb38475a03aaed166801c93",
     "da277baeffd0975b58d221bf",
-    "3985389eb71ef5bd1df9fe98"
+    "3985389eb71ef5bd1df9fe98",
+    "86c288592cecd35a17e4c602",
+    "4bd96863752934b201905a17"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6327,7 +6329,9 @@
     "https://www.facebook.com/DuyTanHTi/posts/pfbid02Ki7r5Gu5kQw6ohXTbrMWT2aHX3d5i1sLk8yF7mvzynM6mDUab6haxRBRz41FeE9Ql",
     "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid0AkiYMqvDhJSrgAo3QpYYA4ZM9gDncPGq85g1RFUz4BfPoc4RQDor33txjuLDoQvMl",
     "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid02jPywC56zUbuXmwfFCZFoc11aCncuoXs5jfEv1siYayr1YfcqbzMvNkQQm7GLiKiJl",
-    "https://www.facebook.com/daihocduytan.dtu/posts/pfbid02TAGDqEPHJvGoMUa7qofWg6M3cWutGPBAovg7vSuwFdzToKfEHpaMdY3ALPEGpNbgl"
+    "https://www.facebook.com/daihocduytan.dtu/posts/pfbid02TAGDqEPHJvGoMUa7qofWg6M3cWutGPBAovg7vSuwFdzToKfEHpaMdY3ALPEGpNbgl",
+    "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid02XHenNiQN8mSN1h5Houbxkea37sz1SFz73HkVK5H4Q43VjS2Xcs16i5mjGPAfAXr4l",
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0rmefiwYbQXnzx7P5iovYRQgKkEq9sv59kWRraDthjZncn5j2jaAF8vtEVfxD5Zs5l"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20177,7 +20181,18 @@
     "legacy-fp:c7db3dd62fea8e8778dc5d669df60d89",
     "legacy-fp:53c28e9818d28fe7e313bf5aba80ac06",
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
-    "legacy-fp:e0548248a1138825c2852184af9c5a97"
+    "legacy-fp:e0548248a1138825c2852184af9c5a97",
+    "uid:86c288592cecd35a17e4c602",
+    "url:86c288592cecd35a17e4c602b693474c",
+    "author-text:dtu - truong dao tao quoc te:9c2a5ba76f46ce8a5b68b27c456d10c1",
+    "author-loose:dtu - truong dao tao quoc te:aacf3cbebcd8726f3a462ec814c80b01",
+    "author-image:dtu - truong dao tao quoc te:6ebbf73a2f8b85d6fff47c5a5f2b14f1",
+    "uid:4bd96863752934b201905a17",
+    "url:4bd96863752934b201905a179158c601",
+    "author-text:duy tan university:4dc1ea96a9b6022833527d867a366347",
+    "author-loose:duy tan university:98b575080a75bbedc2789d81b3398cfa",
+    "author-firstline:duy tan university:fc30cf92debc761f8ff79e18de82dd95",
+    "author-image:duy tan university:0cd62cbe555f438adb8216c055134f08"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -21335,39 +21350,11 @@
     "c7db3dd62fea8e8778dc5d669df60d89",
     "53c28e9818d28fe7e313bf5aba80ac06",
     "fd2e83234fec3755f30f64ade4677751",
-    "e0548248a1138825c2852184af9c5a97"
+    "e0548248a1138825c2852184af9c5a97",
+    "9c2a5ba76f46ce8a5b68b27c456d10c1",
+    "4dc1ea96a9b6022833527d867a366347"
   ],
   "records": [
-    {
-      "uid": "86b0f2c4f5472a04688f9790",
-      "author": "Tuyển sinh Đại học Duy Tân",
-      "url": "https://www.facebook.com/tuyensinhDTU/posts/pfbid0ZnHLMEAdNJfNSPB39dVhq4oEfvE1UxSbjD7Kz7dvET85ZE8Kjs66QWbW6mKwEr5el",
-      "textHash": "5e32e1cb33686279c56ba953",
-      "keys": [
-        "uid:86b0f2c4f5472a04688f9790",
-        "url:86b0f2c4f5472a04688f979005d935bb",
-        "author-text:tuyen sinh dai hoc duy tan:5e32e1cb33686279c56ba9534d12dd13",
-        "author-loose:tuyen sinh dai hoc duy tan:74ac745d359d96394c781c0ecd6d8db7",
-        "author-firstline:tuyen sinh dai hoc duy tan:39877e9a7447c73e201aa564ceb21a8f",
-        "author-image:tuyen sinh dai hoc duy tan:c32100e75c528a74e03b859fa29872e6"
-      ],
-      "seenAt": "2026-07-25T02:41:53.433Z"
-    },
-    {
-      "uid": "06aed9b94fca12618d3b1ba4",
-      "author": "Duy Tan University",
-      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid036dgthUxdS25MHRcEnh6B4XR9wr98DRQpkcRQnJrsvNnQvvAUxcFDmp9WwN9nWqFRl",
-      "textHash": "cffd1280ba49766979f3ba6b",
-      "keys": [
-        "uid:06aed9b94fca12618d3b1ba4",
-        "url:06aed9b94fca12618d3b1ba4efd1b56b",
-        "author-text:duy tan university:cffd1280ba49766979f3ba6b7f7ea0a4",
-        "author-loose:duy tan university:177621fc2b71be0632e91300ad4252cf",
-        "author-firstline:duy tan university:39877e9a7447c73e201aa564ceb21a8f",
-        "author-image:duy tan university:f7a5412a88af47bbc05b541b9b23e7fd"
-      ],
-      "seenAt": "2026-07-25T02:41:57.146Z"
-    },
     {
       "uid": "06aed9b94fca12618d3b1ba4",
       "author": "Duy Tan University",
@@ -95855,7 +95842,36 @@
         "author-image:dai hoc duy tan:46c8564a33d348f39f63cee5b086968b"
       ],
       "seenAt": "2026-12-04T08:41:34.123Z"
+    },
+    {
+      "uid": "86c288592cecd35a17e4c602",
+      "author": "DTU - Trường Đào tạo Quốc tế",
+      "url": "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid02XHenNiQN8mSN1h5Houbxkea37sz1SFz73HkVK5H4Q43VjS2Xcs16i5mjGPAfAXr4l",
+      "textHash": "9c2a5ba76f46ce8a5b68b27c",
+      "keys": [
+        "uid:86c288592cecd35a17e4c602",
+        "url:86c288592cecd35a17e4c602b693474c",
+        "author-text:dtu - truong dao tao quoc te:9c2a5ba76f46ce8a5b68b27c456d10c1",
+        "author-loose:dtu - truong dao tao quoc te:aacf3cbebcd8726f3a462ec814c80b01",
+        "author-image:dtu - truong dao tao quoc te:6ebbf73a2f8b85d6fff47c5a5f2b14f1"
+      ],
+      "seenAt": "2026-12-04T12:42:01.607Z"
+    },
+    {
+      "uid": "4bd96863752934b201905a17",
+      "author": "Duy Tan University",
+      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid0rmefiwYbQXnzx7P5iovYRQgKkEq9sv59kWRraDthjZncn5j2jaAF8vtEVfxD5Zs5l",
+      "textHash": "4dc1ea96a9b6022833527d86",
+      "keys": [
+        "uid:4bd96863752934b201905a17",
+        "url:4bd96863752934b201905a179158c601",
+        "author-text:duy tan university:4dc1ea96a9b6022833527d867a366347",
+        "author-loose:duy tan university:98b575080a75bbedc2789d81b3398cfa",
+        "author-firstline:duy tan university:fc30cf92debc761f8ff79e18de82dd95",
+        "author-image:duy tan university:0cd62cbe555f438adb8216c055134f08"
+      ],
+      "seenAt": "2026-12-04T12:42:04.226Z"
     }
   ],
-  "updatedAt": "2026-12-04T10:40:43.130Z"
+  "updatedAt": "2026-12-04T12:42:04.235Z"
 }
