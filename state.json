@@ -3237,7 +3237,8 @@
     "725c7576ec8a9b74e8b69da1",
     "01aaf4852a3fbac8c0e56b53",
     "6024923dc9c313fe4e75e7ae",
-    "0a8238accb667b5c47d789bb"
+    "0a8238accb667b5c47d789bb",
+    "13fc60ce9bdea66d675bf9e6"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6351,7 +6352,8 @@
     "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0Pcd2v4kvTcZEE8t7bBXqgxLG17Bpu5bnBNiKSvMqGniRSJk1TpWfBs8LPMsimjnul",
     "https://www.facebook.com/Duy.Tan.University/posts/pfbid0HPaEoHF77M1f2Xi99er6z1hgZcvYg6e1cJLHJjZf5yUrycgavnbiHv2Nw48eRqrXl",
     "https://www.facebook.com/tuyensinhDTU/posts/pfbid0RbHyjLWUvfVExv8zWqVT3ZrPwctaBAtNyXfbVKLcMMrwciwbpwcE1urgxZrNbD8kl",
-    "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid0FPp12TE135RvpxWqYNGpY5g3Q9EBnDToAFWPfVs3S9PXYEBBDFaUov3b6m7YW2etl"
+    "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid0FPp12TE135RvpxWqYNGpY5g3Q9EBnDToAFWPfVs3S9PXYEBBDFaUov3b6m7YW2etl",
+    "https://www.facebook.com/DuyTanHTi/posts/pfbid02nNXztks6yqDosXGioDtRTV7jFftLC5bbDLf2CUkZU4qs5Ty5w6J4vk9ayLUwQgAGl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20257,7 +20259,13 @@
     "legacy-fp:e0548248a1138825c2852184af9c5a97",
     "legacy-fp:d7d5e276a33ec2273e336e02439e8c33",
     "legacy-fp:a5968f1fffc03bbb6d11b0d3c3df6507",
-    "legacy-fp:306d08cf5835a51c48686e769306f9fb"
+    "legacy-fp:306d08cf5835a51c48686e769306f9fb",
+    "uid:13fc60ce9bdea66d675bf9e6",
+    "url:13fc60ce9bdea66d675bf9e630d0c5a2",
+    "author-text:truong du lich - dai hoc duy tan:a661290458034c231ace172d3fa411b5",
+    "author-loose:truong du lich - dai hoc duy tan:901c8e0165d49f138dca55b2c0290d2e",
+    "author-firstline:truong du lich - dai hoc duy tan:8279eb2cb60098dccab8ca1e3d4840d6",
+    "author-image:truong du lich - dai hoc duy tan:2690b161500f49e58aad06b9eec244d4"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -21420,24 +21428,10 @@
     "e0548248a1138825c2852184af9c5a97",
     "d7d5e276a33ec2273e336e02439e8c33",
     "a5968f1fffc03bbb6d11b0d3c3df6507",
-    "306d08cf5835a51c48686e769306f9fb"
+    "306d08cf5835a51c48686e769306f9fb",
+    "a661290458034c231ace172d3fa411b5"
   ],
   "records": [
-    {
-      "uid": "86b0f2c4f5472a04688f9790",
-      "author": "Tuyển sinh Đại học Duy Tân",
-      "url": "https://www.facebook.com/tuyensinhDTU/posts/pfbid0ZnHLMEAdNJfNSPB39dVhq4oEfvE1UxSbjD7Kz7dvET85ZE8Kjs66QWbW6mKwEr5el",
-      "textHash": "5e32e1cb33686279c56ba953",
-      "keys": [
-        "uid:86b0f2c4f5472a04688f9790",
-        "url:86b0f2c4f5472a04688f979005d935bb",
-        "author-text:tuyen sinh dai hoc duy tan:5e32e1cb33686279c56ba9534d12dd13",
-        "author-loose:tuyen sinh dai hoc duy tan:74ac745d359d96394c781c0ecd6d8db7",
-        "author-firstline:tuyen sinh dai hoc duy tan:39877e9a7447c73e201aa564ceb21a8f",
-        "author-image:tuyen sinh dai hoc duy tan:c32100e75c528a74e03b859fa29872e6"
-      ],
-      "seenAt": "2026-07-25T10:41:33.360Z"
-    },
     {
       "uid": "1689e986c1cb193f3c8d9c07",
       "author": "Tuyển sinh Đại học Duy Tân",
@@ -95936,7 +95930,22 @@
         "author-image:tuoi tre truong cong nghe - dai hoc duy tan:d5ff6b609fd249627945853537916a02"
       ],
       "seenAt": "2026-12-05T14:41:33.239Z"
+    },
+    {
+      "uid": "13fc60ce9bdea66d675bf9e6",
+      "author": "Trường Du lịch - Đại học Duy Tân",
+      "url": "https://www.facebook.com/DuyTanHTi/posts/pfbid02nNXztks6yqDosXGioDtRTV7jFftLC5bbDLf2CUkZU4qs5Ty5w6J4vk9ayLUwQgAGl",
+      "textHash": "a661290458034c231ace172d",
+      "keys": [
+        "uid:13fc60ce9bdea66d675bf9e6",
+        "url:13fc60ce9bdea66d675bf9e630d0c5a2",
+        "author-text:truong du lich - dai hoc duy tan:a661290458034c231ace172d3fa411b5",
+        "author-loose:truong du lich - dai hoc duy tan:901c8e0165d49f138dca55b2c0290d2e",
+        "author-firstline:truong du lich - dai hoc duy tan:8279eb2cb60098dccab8ca1e3d4840d6",
+        "author-image:truong du lich - dai hoc duy tan:2690b161500f49e58aad06b9eec244d4"
+      ],
+      "seenAt": "2026-12-06T02:41:38.552Z"
     }
   ],
-  "updatedAt": "2026-12-06T00:40:32.788Z"
+  "updatedAt": "2026-12-06T02:41:38.558Z"
 }
