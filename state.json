@@ -12804,6 +12804,9 @@
     "author-text:dtu - truong dao tao quoc te:9c2a5ba76f46ce8a5b68b27c456d10c1",
     "author-loose:dtu - truong dao tao quoc te:aacf3cbebcd8726f3a462ec814c80b01",
     "author-image:dtu - truong dao tao quoc te:6ebbf73a2f8b85d6fff47c5a5f2b14f1",
+    "author-text:lcdkck dtu:a32c20a4e2c11e37fcb7f38c7afabd57",
+    "author-loose:lcdkck dtu:558d039e810433d7fccfc80a49b29875",
+    "author-firstline:lcdkck dtu:76d4a809437de3812856f71f7ec5471d",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -16053,6 +16056,7 @@
     "uid:cb5a9dabac7d231ac9eba2c5",
     "uid:1169660465589761",
     "uid:4cbccb49a12addab9469943f",
+    "uid:a3bee8d018c1aa24b03b41ca",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -19178,6 +19182,7 @@
     "url:cb5a9dabac7d231ac9eba2c51046f079",
     "url:79f5bb942382f8c5e39cadb0291ee78e",
     "url:4cbccb49a12addab9469943ffea04f42",
+    "url:a3bee8d018c1aa24b03b41ca2d7c090a",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -20293,7 +20298,6 @@
     "legacy-fp:80567b2bc40181a20893c32430415192",
     "legacy-fp:70c1e23ca6449d7580595b67f514d989",
     "legacy-fp:5e8ad15fbe0489defe9f864fa11f6529",
-    "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57",
     "legacy-fp:6f3b22e6e52d25b56cc9851c9ec7b65c",
     "legacy-fp:b0dc41347ac50b2e6318446593fe53ce",
     "legacy-fp:9b11bab6c9c1461712355b4bd644fc2a",
@@ -20345,11 +20349,7 @@
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
     "legacy-fp:c534879281fb78ef3c94bdda75b5b626",
     "legacy-fp:9c2a5ba76f46ce8a5b68b27c456d10c1",
-    "uid:a3bee8d018c1aa24b03b41ca",
-    "url:a3bee8d018c1aa24b03b41ca2d7c090a",
-    "author-text:lcdkck dtu:a32c20a4e2c11e37fcb7f38c7afabd57",
-    "author-loose:lcdkck dtu:558d039e810433d7fccfc80a49b29875",
-    "author-firstline:lcdkck dtu:76d4a809437de3812856f71f7ec5471d"
+    "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -96037,5 +96037,5 @@
       "seenAt": "2026-12-07T10:40:44.151Z"
     }
   ],
-  "updatedAt": "2026-12-07T10:40:44.166Z"
+  "updatedAt": "2026-12-07T12:40:13.173Z"
 }
