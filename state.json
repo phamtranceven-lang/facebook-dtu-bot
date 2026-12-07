@@ -3250,7 +3250,8 @@
     "e1f6aba88b161b0695e52d4d",
     "cb5a9dabac7d231ac9eba2c5",
     "1169660465589761",
-    "4cbccb49a12addab9469943f"
+    "4cbccb49a12addab9469943f",
+    "a3bee8d018c1aa24b03b41ca"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6377,7 +6378,8 @@
     "https://www.facebook.com/DuyTanHTi/posts/pfbid0bEfhtduDsmuGC9kqn2e3pbvw5uPWF6imH5nQ6mAwf9PCNYcRsDgL2rVwq6Sxormbl",
     "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid0fgBjymCtp466RBpPtkZDXMVckxxeFZ3CxvAiGpth3RsFkeyaDta9NiUwQoQTsUTAl",
     "https://www.facebook.com/post/1169660465589761",
-    "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid0TZrbAQWGTwiDyUCJQ5UsFbDheoS9e8mpnCKSGSTWbMLJcevGvWY1mnYeEiiQuYVgl"
+    "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid0TZrbAQWGTwiDyUCJQ5UsFbDheoS9e8mpnCKSGSTWbMLJcevGvWY1mnYeEiiQuYVgl",
+    "https://www.facebook.com/LCDKCKDTU/posts/pfbid0rowm4uKARLuiUNkQeWbrTVtKdBuvNQCQcRj9evYtTC5EQ21jZQGAcDUd1fNSUqyWl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20342,7 +20344,12 @@
     "legacy-fp:0c91f31cb5870d0be74e0b34946254d3",
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
     "legacy-fp:c534879281fb78ef3c94bdda75b5b626",
-    "legacy-fp:9c2a5ba76f46ce8a5b68b27c456d10c1"
+    "legacy-fp:9c2a5ba76f46ce8a5b68b27c456d10c1",
+    "uid:a3bee8d018c1aa24b03b41ca",
+    "url:a3bee8d018c1aa24b03b41ca2d7c090a",
+    "author-text:lcdkck dtu:a32c20a4e2c11e37fcb7f38c7afabd57",
+    "author-loose:lcdkck dtu:558d039e810433d7fccfc80a49b29875",
+    "author-firstline:lcdkck dtu:76d4a809437de3812856f71f7ec5471d"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -21460,7 +21467,6 @@
     "80567b2bc40181a20893c32430415192",
     "70c1e23ca6449d7580595b67f514d989",
     "5e8ad15fbe0489defe9f864fa11f6529",
-    "a32c20a4e2c11e37fcb7f38c7afabd57",
     "6f3b22e6e52d25b56cc9851c9ec7b65c",
     "b0dc41347ac50b2e6318446593fe53ce",
     "9b11bab6c9c1461712355b4bd644fc2a",
@@ -21511,24 +21517,10 @@
     "0c91f31cb5870d0be74e0b34946254d3",
     "fd2e83234fec3755f30f64ade4677751",
     "c534879281fb78ef3c94bdda75b5b626",
-    "9c2a5ba76f46ce8a5b68b27c456d10c1"
+    "9c2a5ba76f46ce8a5b68b27c456d10c1",
+    "a32c20a4e2c11e37fcb7f38c7afabd57"
   ],
   "records": [
-    {
-      "uid": "e402764e609408cec5c4900b",
-      "author": "Tuổi trẻ Trường Kinh tế - Đại học Duy Tân",
-      "url": "https://www.facebook.com/dtkt.dtu/posts/pfbid0jgj9uG5AbSH6DuxFhH3jExUC4CgmvwykVtYXLh9hGZJfQ6ZhtVK4iS5jFFxdRiLrl",
-      "textHash": "1fd31aa56d94604a76335d97",
-      "keys": [
-        "uid:e402764e609408cec5c4900b",
-        "url:e402764e609408cec5c4900ba183b97a",
-        "author-text:tuoi tre truong kinh te - dai hoc duy tan:1fd31aa56d94604a76335d97c16d283e",
-        "author-loose:tuoi tre truong kinh te - dai hoc duy tan:709c7a199649be96c315ded11930b615",
-        "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:35e5cd25e93c18ecb65801944d214f51",
-        "author-image:tuoi tre truong kinh te - dai hoc duy tan:bf5c69ff783dfb5b773cb16f3d085e18"
-      ],
-      "seenAt": "2026-07-26T00:40:55.797Z"
-    },
     {
       "uid": "ad3ed2c3a3fab2aca50b8336",
       "author": "Tuổi trẻ Trường Kinh tế - Đại học Duy Tân",
@@ -96029,7 +96021,21 @@
         "author-image:dtu - truong dao tao quoc te:6ebbf73a2f8b85d6fff47c5a5f2b14f1"
       ],
       "seenAt": "2026-12-07T06:41:33.679Z"
+    },
+    {
+      "uid": "a3bee8d018c1aa24b03b41ca",
+      "author": "LCDKCK DTU",
+      "url": "https://www.facebook.com/LCDKCKDTU/posts/pfbid0rowm4uKARLuiUNkQeWbrTVtKdBuvNQCQcRj9evYtTC5EQ21jZQGAcDUd1fNSUqyWl",
+      "textHash": "a32c20a4e2c11e37fcb7f38c",
+      "keys": [
+        "uid:a3bee8d018c1aa24b03b41ca",
+        "url:a3bee8d018c1aa24b03b41ca2d7c090a",
+        "author-text:lcdkck dtu:a32c20a4e2c11e37fcb7f38c7afabd57",
+        "author-loose:lcdkck dtu:558d039e810433d7fccfc80a49b29875",
+        "author-firstline:lcdkck dtu:76d4a809437de3812856f71f7ec5471d"
+      ],
+      "seenAt": "2026-12-07T10:40:44.151Z"
     }
   ],
-  "updatedAt": "2026-12-07T08:39:55.878Z"
+  "updatedAt": "2026-12-07T10:40:44.166Z"
 }
