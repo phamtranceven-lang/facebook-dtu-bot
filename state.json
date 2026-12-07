@@ -3245,7 +3245,8 @@
     "90915a41bdaf66750940da04",
     "b9b40aabd414595e8865dc80",
     "cec1f1ff38ce361b0f899fde",
-    "f61f48ae12f6090e9f71ed9b"
+    "f61f48ae12f6090e9f71ed9b",
+    "ee005cef9da3674db7af3457"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6367,7 +6368,8 @@
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid02JmJBeUad4qycBt4WPyskehDgrYRZ33nEcPKFGgLdgA5RrhxuB9ajk1Rd3QQu8jasl",
     "https://www.facebook.com/dtkt.dtu/posts/pfbid02rymn3vLiYGtUHGze9yHS3soS1HVfzZgiJTrcxb3i8eUp3gti5bm8528kUvdw4SpBl",
     "https://www.facebook.com/DuyTanHTi/posts/pfbid05MPqQ6W7ij8eStG9p7yfYZBFYrEYVBRVHWwith6SGFhfXaKm6wv5hsYX9NpwWUczl",
-    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid02Rtsitk82xhNEToBKyPuHWJ1Uj5aHw2FgajUG1xncu5vE2VAVi4EKvUtQ5CKNKTCxl"
+    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid02Rtsitk82xhNEToBKyPuHWJ1Uj5aHw2FgajUG1xncu5vE2VAVi4EKvUtQ5CKNKTCxl",
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid02q6zvn4dBtN5ru1WjLzE4hSEy5y1xu5cHRAE7kBJUZr1DbgEHEakgks72hnYucCnVl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20313,7 +20315,13 @@
     "legacy-fp:306d08cf5835a51c48686e769306f9fb",
     "legacy-fp:6faab7bed456b7bd235c4c44d222137b",
     "legacy-fp:eac6a5c0bec24fbf062947f56730b767",
-    "legacy-fp:3e582ff17d8f3973571427d761522130"
+    "legacy-fp:3e582ff17d8f3973571427d761522130",
+    "uid:ee005cef9da3674db7af3457",
+    "url:ee005cef9da3674db7af3457b9749183",
+    "author-text:duy tan university:513103f0c1cdaccd76d3d8a2d2d7623c",
+    "author-loose:duy tan university:3f9f8bd198c82d2c5e4c122913df26b9",
+    "author-firstline:duy tan university:df66aa65579a458288e2bae4fc244151",
+    "author-image:duy tan university:35ceb6e31279d5abc3f5366ae30eef16"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -21480,22 +21488,10 @@
     "306d08cf5835a51c48686e769306f9fb",
     "6faab7bed456b7bd235c4c44d222137b",
     "eac6a5c0bec24fbf062947f56730b767",
-    "3e582ff17d8f3973571427d761522130"
+    "3e582ff17d8f3973571427d761522130",
+    "513103f0c1cdaccd76d3d8a2d2d7623c"
   ],
   "records": [
-    {
-      "uid": "0b225e4271a0892939a88c56",
-      "author": "Đại học Duy Tân",
-      "url": "https://www.facebook.com/daihocduytan.dtu/posts/pfbid0JojXUB7vCpRjPY4Jty8GxwXiQjkrFwghAUQQ3Z4bFTB4gPQFbhGkyno2GFumjcrRl",
-      "textHash": "411ad46c46d2d4d9274c218d",
-      "keys": [
-        "uid:0b225e4271a0892939a88c56",
-        "url:0b225e4271a0892939a88c56c708f02a",
-        "author-text:dai hoc duy tan:411ad46c46d2d4d9274c218d505d00ac",
-        "author-loose:dai hoc duy tan:de4361bfcbf68300fd200cfe9f262f54"
-      ],
-      "seenAt": "2026-07-25T14:41:23.243Z"
-    },
     {
       "uid": "240123906681384aaddd14ae",
       "author": "Đại học Duy Tân",
@@ -95995,7 +95991,22 @@
         "author-image:dtu - truong ngon ngu - xa hoi nhan van:b4e32f80a2d039e1a407d1efc01b4787"
       ],
       "seenAt": "2026-12-07T00:41:28.066Z"
+    },
+    {
+      "uid": "ee005cef9da3674db7af3457",
+      "author": "Duy Tan University",
+      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid02q6zvn4dBtN5ru1WjLzE4hSEy5y1xu5cHRAE7kBJUZr1DbgEHEakgks72hnYucCnVl",
+      "textHash": "513103f0c1cdaccd76d3d8a2",
+      "keys": [
+        "uid:ee005cef9da3674db7af3457",
+        "url:ee005cef9da3674db7af3457b9749183",
+        "author-text:duy tan university:513103f0c1cdaccd76d3d8a2d2d7623c",
+        "author-loose:duy tan university:3f9f8bd198c82d2c5e4c122913df26b9",
+        "author-firstline:duy tan university:df66aa65579a458288e2bae4fc244151",
+        "author-image:duy tan university:35ceb6e31279d5abc3f5366ae30eef16"
+      ],
+      "seenAt": "2026-12-07T04:42:08.102Z"
     }
   ],
-  "updatedAt": "2026-12-07T02:40:48.522Z"
+  "updatedAt": "2026-12-07T04:42:08.108Z"
 }
