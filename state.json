@@ -12821,6 +12821,10 @@
     "author-loose:dai hoc duy tan:e7770b9ea0dba959ad9f88088db63eed",
     "author-firstline:dai hoc duy tan:d31d9e0bf71a5ad79f32a7b866826ade",
     "author-image:dai hoc duy tan:b4f7d400bbb8240816ba60961615fe66",
+    "author-text:duy tan university:53c7817a05e5b3084918c85770da73d1",
+    "author-loose:duy tan university:138eaeebb8d76d535b099d0822f08960",
+    "author-firstline:duy tan university:a365eab8cf56016a40ab3f663553257e",
+    "author-image:duy tan university:baa9d46ee29429883560c72395ba3e9a",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -16073,6 +16077,7 @@
     "uid:a3bee8d018c1aa24b03b41ca",
     "uid:62e806d6e6821f8a1b72e10b",
     "uid:6ab6c6a56b4dc09f352e8645",
+    "uid:c782c2926dcfa3b86cebe1c2",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -19201,6 +19206,7 @@
     "url:a3bee8d018c1aa24b03b41ca2d7c090a",
     "url:62e806d6e6821f8a1b72e10b648acff7",
     "url:6ab6c6a56b4dc09f352e864531f25225",
+    "url:c782c2926dcfa3b86cebe1c214491b17",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -20370,12 +20376,7 @@
     "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57",
     "legacy-fp:055c0b1f8396aae2f4b1e1b1395f8468",
     "legacy-fp:89898ed2327a2327bcb6cb30e8cc28ce",
-    "uid:c782c2926dcfa3b86cebe1c2",
-    "url:c782c2926dcfa3b86cebe1c214491b17",
-    "author-text:duy tan university:53c7817a05e5b3084918c85770da73d1",
-    "author-loose:duy tan university:138eaeebb8d76d535b099d0822f08960",
-    "author-firstline:duy tan university:a365eab8cf56016a40ab3f663553257e",
-    "author-image:duy tan university:baa9d46ee29429883560c72395ba3e9a"
+    "legacy-fp:53c7817a05e5b3084918c85770da73d1"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -96066,5 +96067,5 @@
       "seenAt": "2026-12-08T08:40:36.712Z"
     }
   ],
-  "updatedAt": "2026-12-08T08:40:36.717Z"
+  "updatedAt": "2026-12-08T10:39:56.936Z"
 }
