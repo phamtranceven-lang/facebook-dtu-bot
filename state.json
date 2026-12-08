@@ -3251,7 +3251,8 @@
     "cb5a9dabac7d231ac9eba2c5",
     "1169660465589761",
     "4cbccb49a12addab9469943f",
-    "a3bee8d018c1aa24b03b41ca"
+    "a3bee8d018c1aa24b03b41ca",
+    "62e806d6e6821f8a1b72e10b"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6379,7 +6380,8 @@
     "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid0fgBjymCtp466RBpPtkZDXMVckxxeFZ3CxvAiGpth3RsFkeyaDta9NiUwQoQTsUTAl",
     "https://www.facebook.com/post/1169660465589761",
     "https://www.facebook.com/DTU.InternationalSchool/posts/pfbid0TZrbAQWGTwiDyUCJQ5UsFbDheoS9e8mpnCKSGSTWbMLJcevGvWY1mnYeEiiQuYVgl",
-    "https://www.facebook.com/LCDKCKDTU/posts/pfbid0rowm4uKARLuiUNkQeWbrTVtKdBuvNQCQcRj9evYtTC5EQ21jZQGAcDUd1fNSUqyWl"
+    "https://www.facebook.com/LCDKCKDTU/posts/pfbid0rowm4uKARLuiUNkQeWbrTVtKdBuvNQCQcRj9evYtTC5EQ21jZQGAcDUd1fNSUqyWl",
+    "https://www.facebook.com/tuyensinhDTU/posts/pfbid0kgU1UTHrREE7FhHH6ipgET8etFVao662tKcktbNPhCeRMNZRiE3mucKj8HB1Vcuol"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20349,7 +20351,13 @@
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
     "legacy-fp:c534879281fb78ef3c94bdda75b5b626",
     "legacy-fp:9c2a5ba76f46ce8a5b68b27c456d10c1",
-    "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57"
+    "legacy-fp:a32c20a4e2c11e37fcb7f38c7afabd57",
+    "uid:62e806d6e6821f8a1b72e10b",
+    "url:62e806d6e6821f8a1b72e10b648acff7",
+    "author-text:tuyen sinh dai hoc duy tan:055c0b1f8396aae2f4b1e1b1395f8468",
+    "author-loose:tuyen sinh dai hoc duy tan:bd82f51d7e0520d5b1283e2970a1e141",
+    "author-firstline:tuyen sinh dai hoc duy tan:55e4ff4dc627cd9960e6f94376220fd9",
+    "author-image:tuyen sinh dai hoc duy tan:268ef2d33a4f0e7c2ff30f7029d0452f"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -21518,24 +21526,10 @@
     "fd2e83234fec3755f30f64ade4677751",
     "c534879281fb78ef3c94bdda75b5b626",
     "9c2a5ba76f46ce8a5b68b27c456d10c1",
-    "a32c20a4e2c11e37fcb7f38c7afabd57"
+    "a32c20a4e2c11e37fcb7f38c7afabd57",
+    "055c0b1f8396aae2f4b1e1b1395f8468"
   ],
   "records": [
-    {
-      "uid": "ad3ed2c3a3fab2aca50b8336",
-      "author": "Tuổi trẻ Trường Kinh tế - Đại học Duy Tân",
-      "url": "https://www.facebook.com/dtkt.dtu/posts/pfbid02Q9TF4xHhUJ5aeB2Hz1fXAu4TkgMJqy33DscxyS6sSsnkUa5nrCHJeLC2msmEMD5Dl",
-      "textHash": "4ec860614479b7ac3942987c",
-      "keys": [
-        "uid:ad3ed2c3a3fab2aca50b8336",
-        "url:ad3ed2c3a3fab2aca50b8336e71e48be",
-        "author-text:tuoi tre truong kinh te - dai hoc duy tan:4ec860614479b7ac3942987c086bbcd5",
-        "author-loose:tuoi tre truong kinh te - dai hoc duy tan:6019fa361cfffbc446688759b305e747",
-        "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:0031e022bc1226daf6c2f7d21ec1b2fd",
-        "author-image:tuoi tre truong kinh te - dai hoc duy tan:e33dcee68003488754cde4d6a0f43725"
-      ],
-      "seenAt": "2026-07-26T00:40:55.798Z"
-    },
     {
       "uid": "80f7ca1762a7bb049b132261",
       "author": "Trường Du lịch - Đại học Duy Tân",
@@ -96035,7 +96029,22 @@
         "author-firstline:lcdkck dtu:76d4a809437de3812856f71f7ec5471d"
       ],
       "seenAt": "2026-12-07T10:40:44.151Z"
+    },
+    {
+      "uid": "62e806d6e6821f8a1b72e10b",
+      "author": "Tuyển sinh Đại học Duy Tân",
+      "url": "https://www.facebook.com/tuyensinhDTU/posts/pfbid0kgU1UTHrREE7FhHH6ipgET8etFVao662tKcktbNPhCeRMNZRiE3mucKj8HB1Vcuol",
+      "textHash": "055c0b1f8396aae2f4b1e1b1",
+      "keys": [
+        "uid:62e806d6e6821f8a1b72e10b",
+        "url:62e806d6e6821f8a1b72e10b648acff7",
+        "author-text:tuyen sinh dai hoc duy tan:055c0b1f8396aae2f4b1e1b1395f8468",
+        "author-loose:tuyen sinh dai hoc duy tan:bd82f51d7e0520d5b1283e2970a1e141",
+        "author-firstline:tuyen sinh dai hoc duy tan:55e4ff4dc627cd9960e6f94376220fd9",
+        "author-image:tuyen sinh dai hoc duy tan:268ef2d33a4f0e7c2ff30f7029d0452f"
+      ],
+      "seenAt": "2026-12-08T04:41:10.045Z"
     }
   ],
-  "updatedAt": "2026-12-08T02:40:03.038Z"
+  "updatedAt": "2026-12-08T04:41:10.050Z"
 }
