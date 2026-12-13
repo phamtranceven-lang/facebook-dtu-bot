@@ -13061,6 +13061,10 @@
     "author-loose:dtu - truong ngon ngu - xa hoi nhan van:725d9c568c91cabfe160cc94102161dc",
     "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:7fe009ccfdecc8c30d947e0e0b094d09",
     "author-image:dtu - truong ngon ngu - xa hoi nhan van:e03b7a80d5fcd89dd193ab0e4e39efc9",
+    "author-text:dtu - truong ngon ngu - xa hoi nhan van:d7652ed9255f8f1a82f9097423f6f5fe",
+    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:9d0744f44be4a1ecd47ce18f9394b688",
+    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:64a525c6105b2dea85796e7457a35b38",
+    "author-image:dtu - truong ngon ngu - xa hoi nhan van:86ae14b4976352f5812385ff403c7ee0",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -16364,6 +16368,7 @@
     "uid:6c541af0a30fcb91471ab10c",
     "uid:c1f54d457ff1b1695bb794d9",
     "uid:9f1c057bc17242bb73a0cac3",
+    "uid:9b0c3f8c0d27feb010444147",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -19543,6 +19548,7 @@
     "url:6c541af0a30fcb91471ab10c833e255a",
     "url:c1f54d457ff1b1695bb794d96f11495a",
     "url:9f1c057bc17242bb73a0cac3d2ca56b1",
+    "url:9b0c3f8c0d27feb0104441477de3ffdb",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -20742,12 +20748,7 @@
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
     "legacy-fp:e08fd887ff8b1fcb61453c4752aeb0c9",
     "legacy-fp:5308875b854a5b41e5730fc8541c9d67",
-    "uid:9b0c3f8c0d27feb010444147",
-    "url:9b0c3f8c0d27feb0104441477de3ffdb",
-    "author-text:dtu - truong ngon ngu - xa hoi nhan van:d7652ed9255f8f1a82f9097423f6f5fe",
-    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:9d0744f44be4a1ecd47ce18f9394b688",
-    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:64a525c6105b2dea85796e7457a35b38",
-    "author-image:dtu - truong ngon ngu - xa hoi nhan van:86ae14b4976352f5812385ff403c7ee0"
+    "legacy-fp:d7652ed9255f8f1a82f9097423f6f5fe"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -96460,5 +96461,5 @@
       "seenAt": "2026-12-13T10:41:29.894Z"
     }
   ],
-  "updatedAt": "2026-12-13T10:41:29.899Z"
+  "updatedAt": "2026-12-13T12:40:29.069Z"
 }
