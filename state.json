@@ -3330,7 +3330,8 @@
     "f225b9781551984044f3f1ad",
     "1169660465589761",
     "20189a225e787854bdfb873e",
-    "b1187d4f270c8da0b9bed6d3"
+    "b1187d4f270c8da0b9bed6d3",
+    "a77b9b41263b2bdf8d2b1f57"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6537,7 +6538,8 @@
     "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid0fwUmvVGMBMuHeqsXujBDAHC5w5xfvuwEVhWdvcqjxhFnvKccdu53oVpAMkn29VZyl",
     "https://www.facebook.com/post/1169660465589761",
     "https://www.facebook.com/tuyensinhDTU/posts/pfbid024uQWcE1haJDZN773Waxmrd9rwEp7bgzhMBC2TEyfxMqkDV7hmRpa6CSnRse4HBoCl",
-    "https://www.facebook.com/DuyTanHTi/posts/pfbid0zzo5HgwMCpfQyarU4Q9B6spYXi9zaVSK2YfE9jnv2nuhXFQxYsjHRaTGxRFuQn2Ll"
+    "https://www.facebook.com/DuyTanHTi/posts/pfbid0zzo5HgwMCpfQyarU4Q9B6spYXi9zaVSK2YfE9jnv2nuhXFQxYsjHRaTGxRFuQn2Ll",
+    "https://www.facebook.com/DuyTanHTi/posts/pfbid02PJ4Xtv9aoJ9iTiWTPetE14vzKApPMU24vdcMhwB4VGt8Ecez5c82op3s6WZFJm5Xl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -20919,7 +20921,13 @@
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
     "legacy-fp:c534879281fb78ef3c94bdda75b5b626",
     "legacy-fp:fff08dba863df185f1c29b6fc8064126",
-    "legacy-fp:b3adf5ff3bc2f72279ac1960a7179e37"
+    "legacy-fp:b3adf5ff3bc2f72279ac1960a7179e37",
+    "uid:a77b9b41263b2bdf8d2b1f57",
+    "url:a77b9b41263b2bdf8d2b1f57bbdf2f46",
+    "author-text:truong du lich - dai hoc duy tan:4a11ea1993f40b25a579ebfeccf291e6",
+    "author-loose:truong du lich - dai hoc duy tan:f77c798c1b408df332ff61ade545cc64",
+    "author-firstline:truong du lich - dai hoc duy tan:500d819965917a00e65d6c3084d69bf6",
+    "author-image:truong du lich - dai hoc duy tan:5cfa7521ed59b368448a49d36777beb6"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -22131,24 +22139,10 @@
     "fd2e83234fec3755f30f64ade4677751",
     "c534879281fb78ef3c94bdda75b5b626",
     "fff08dba863df185f1c29b6fc8064126",
-    "b3adf5ff3bc2f72279ac1960a7179e37"
+    "b3adf5ff3bc2f72279ac1960a7179e37",
+    "4a11ea1993f40b25a579ebfeccf291e6"
   ],
   "records": [
-    {
-      "uid": "cf8ae74eb68bc423cdddec90",
-      "author": "Duy Tan University",
-      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid08QtxzrpaeAkjT49byL8qBwAa7y17k8KwiftS2M4vZxWZJ7mGGSDRD1yZtbSeSAagl",
-      "textHash": "c2cbe883d9cb80fbfc5e8c5e",
-      "keys": [
-        "uid:cf8ae74eb68bc423cdddec90",
-        "url:cf8ae74eb68bc423cdddec907135bc69",
-        "author-text:duy tan university:c2cbe883d9cb80fbfc5e8c5e3f13fcbe",
-        "author-loose:duy tan university:93d5f503012b55786cbe72ee36aa6062",
-        "author-firstline:duy tan university:b54e3d5c6db46ec4271f04e2a892f8da",
-        "author-image:duy tan university:a25d0c21af1446d3d121893745bdbad5"
-      ],
-      "seenAt": "2026-07-29T06:41:02.362Z"
-    },
     {
       "uid": "290b4c4785c4fa02215ff59f",
       "author": "Tuyển sinh Đại học Duy Tân",
@@ -96640,7 +96634,22 @@
         "author-image:truong du lich - dai hoc duy tan:ff475a822a8f8d76e4f2852c63467880"
       ],
       "seenAt": "2026-12-15T12:41:26.353Z"
+    },
+    {
+      "uid": "a77b9b41263b2bdf8d2b1f57",
+      "author": "Trường Du lịch - Đại học Duy Tân",
+      "url": "https://www.facebook.com/DuyTanHTi/posts/pfbid02PJ4Xtv9aoJ9iTiWTPetE14vzKApPMU24vdcMhwB4VGt8Ecez5c82op3s6WZFJm5Xl",
+      "textHash": "4a11ea1993f40b25a579ebfe",
+      "keys": [
+        "uid:a77b9b41263b2bdf8d2b1f57",
+        "url:a77b9b41263b2bdf8d2b1f57bbdf2f46",
+        "author-text:truong du lich - dai hoc duy tan:4a11ea1993f40b25a579ebfeccf291e6",
+        "author-loose:truong du lich - dai hoc duy tan:f77c798c1b408df332ff61ade545cc64",
+        "author-firstline:truong du lich - dai hoc duy tan:500d819965917a00e65d6c3084d69bf6",
+        "author-image:truong du lich - dai hoc duy tan:5cfa7521ed59b368448a49d36777beb6"
+      ],
+      "seenAt": "2026-12-16T00:41:42.340Z"
     }
   ],
-  "updatedAt": "2026-12-15T14:41:29.748Z"
+  "updatedAt": "2026-12-16T00:41:42.349Z"
 }
