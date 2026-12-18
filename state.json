@@ -13284,6 +13284,10 @@
     "author-loose:tuyen sinh dai hoc duy tan:7bc592b9286764a0992946806626efac",
     "author-firstline:tuyen sinh dai hoc duy tan:130ee7980cad707c49d5434648f79a07",
     "author-image:tuyen sinh dai hoc duy tan:4f407d2f6e4c1d42a645d3eadbf8f3c2",
+    "author-text:truong du lich - dai hoc duy tan:abda243794d32aae5de8fbf2cb8c4009",
+    "author-loose:truong du lich - dai hoc duy tan:183c57ee868191bea94ff55be1be682b",
+    "author-firstline:truong du lich - dai hoc duy tan:6887b6feb20e4c73d06b8a3535e074a4",
+    "author-image:truong du lich - dai hoc duy tan:b0e390f12a5b5d7d72a7c115d31c1abb",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -16637,6 +16641,7 @@
     "uid:b178058016917ed885ff0fd7",
     "uid:e44cc6dc8dfef7cc10951354",
     "uid:66039e83475c73614e658dc5",
+    "uid:57e4b3bf4ab6ff9bbd959ef5",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -19866,6 +19871,7 @@
     "url:b178058016917ed885ff0fd749de8b53",
     "url:e44cc6dc8dfef7cc10951354d5dbb10d",
     "url:66039e83475c73614e658dc50e0c095a",
+    "url:57e4b3bf4ab6ff9bbd959ef5813df89e",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -21087,12 +21093,7 @@
     "legacy-fp:5630598e8540d888ec9eb5f77b4811e7",
     "legacy-fp:62288f69886e7547e6c6fba767e6b623",
     "legacy-fp:acf5fdd1aef00177d3169346069028d8",
-    "uid:57e4b3bf4ab6ff9bbd959ef5",
-    "url:57e4b3bf4ab6ff9bbd959ef5813df89e",
-    "author-text:truong du lich - dai hoc duy tan:abda243794d32aae5de8fbf2cb8c4009",
-    "author-loose:truong du lich - dai hoc duy tan:183c57ee868191bea94ff55be1be682b",
-    "author-firstline:truong du lich - dai hoc duy tan:6887b6feb20e4c73d06b8a3535e074a4",
-    "author-image:truong du lich - dai hoc duy tan:b0e390f12a5b5d7d72a7c115d31c1abb"
+    "legacy-fp:abda243794d32aae5de8fbf2cb8c4009"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -96827,5 +96828,5 @@
       "seenAt": "2026-12-17T14:41:34.358Z"
     }
   ],
-  "updatedAt": "2026-12-17T14:41:34.368Z"
+  "updatedAt": "2026-12-18T00:40:54.947Z"
 }
