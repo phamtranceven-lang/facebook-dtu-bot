@@ -13571,6 +13571,10 @@
     "author-loose:duy tan university:67aaf1c3067c2c43d4b7fe1447d3486d",
     "author-firstline:duy tan university:4fb9def47d5987cefd97483c71af7d52",
     "author-image:duy tan university:dad478126f4d841dabe6203675c3e99a",
+    "author-text:tuyen sinh dai hoc duy tan:368ae1fbd653aec2a0dad4ba2072b863",
+    "author-loose:tuyen sinh dai hoc duy tan:f6c1f9c14d0933859d24857bbcb884f2",
+    "author-firstline:tuyen sinh dai hoc duy tan:4fb9def47d5987cefd97483c71af7d52",
+    "author-image:tuyen sinh dai hoc duy tan:49d4f6f6e1417a660450abf77f0b3f0a",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -16990,6 +16994,7 @@
     "uid:5aa4754c5a919f1191f8c4a5",
     "uid:be7f796267fc007e4e079563",
     "uid:327035921c4560665bfa291a",
+    "uid:5d049e880acc9dac4d9100b1",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -20285,6 +20290,7 @@
     "url:5aa4754c5a919f1191f8c4a56730ca46",
     "url:be7f796267fc007e4e079563c09438aa",
     "url:327035921c4560665bfa291a042d06cd",
+    "url:5d049e880acc9dac4d9100b17e693f89",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -21534,12 +21540,7 @@
     "legacy-fp:381f94333fd28790e7c230d06fbad38f",
     "legacy-fp:36818ea033ae9dfee1c99209f1063976",
     "legacy-fp:07a3bfb7fa195fa0f29bf6e322757074",
-    "uid:5d049e880acc9dac4d9100b1",
-    "url:5d049e880acc9dac4d9100b17e693f89",
-    "author-text:tuyen sinh dai hoc duy tan:368ae1fbd653aec2a0dad4ba2072b863",
-    "author-loose:tuyen sinh dai hoc duy tan:f6c1f9c14d0933859d24857bbcb884f2",
-    "author-firstline:tuyen sinh dai hoc duy tan:4fb9def47d5987cefd97483c71af7d52",
-    "author-image:tuyen sinh dai hoc duy tan:49d4f6f6e1417a660450abf77f0b3f0a"
+    "legacy-fp:368ae1fbd653aec2a0dad4ba2072b863"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -97299,5 +97300,5 @@
       "seenAt": "2026-12-23T06:41:26.431Z"
     }
   ],
-  "updatedAt": "2026-12-23T06:41:26.437Z"
+  "updatedAt": "2026-12-23T08:40:50.316Z"
 }
