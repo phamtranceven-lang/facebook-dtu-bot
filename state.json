@@ -3458,11 +3458,13 @@
     "19d413731bf8b459edbef47a",
     "0582e598ccb71ca89245b880",
     "6cb765aa9e8381ee06d13b13",
+    "80c85c3e9dda4efb157acfcc",
+    "8f6ba5a1111c52f33c9be64f",
+    "7deb1ed75677d6dd765f14eb",
+    "531c621007c17d5da84b0234",
     "f82517f9fbea2598e190c2ab",
     "283cf0ff84e87ed739bec269",
-    "80c85c3e9dda4efb157acfcc",
-    "dc5f84a080e083c8e0f4956c",
-    "8f6ba5a1111c52f33c9be64f"
+    "dc5f84a080e083c8e0f4956c"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6797,11 +6799,13 @@
     "https://www.facebook.com/DuyTanHTi/posts/pfbid02ZNLmzUwFL45vFBMHACsb6zKBmUFCFbCUPk1kqhyV9CaiLDCLEJg868JGQgxDjqC5l",
     "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid0frToGvnKub5e8d2iLrFJ5XF7CdFXX3Kfbt9qXQyExDBooxpwPbiq7uDjXD76uyypl",
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid02JwaEweA4AH8Mbh97C5StJS855x1YCSeFYt8c4z4yFo2T2HVU7BegBxFnAxzf4jG3l",
+    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid02zVCpc56mnBanZP2rvsvT3zz2vrNXzqKuAQtCCBFJuuhhEsPsSNBxbfz8Xn4ciUtjl",
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0CuEENhsDPL94Vs7ku3rTn3qx76jHm5ZMUZr7fptu1SecKQsLvjp7UVbCJ3SSPCkql",
+    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0s9BGdA4KKYar8yrtxyTibMXPH6wsFwDKJnTdoooSbkJJ95qPtkdea3bLYftTe7pnl",
+    "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid0FPw42UXhKAuBGeKhs9DquPsDeasGmdFt3ZTDWdUmyVMK9kKLbBTRYJTBLPXnjptol",
     "https://www.facebook.com/dtkt.dtu/posts/pfbid03z7tEJqTPh1oyhtdT3x7f7TxZERbHXwswpCHohBAjTkcTdSfvYreCuAJia3ChyF8l",
     "https://www.facebook.com/DuyTanHTi/posts/pfbid0Vphb5KJtUosAbN456C3KuUK6oX7GW8UXTMkXmhek215zWB9RsXtTwWQZAK9gwKVzl",
-    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid02zVCpc56mnBanZP2rvsvT3zz2vrNXzqKuAQtCCBFJuuhhEsPsSNBxbfz8Xn4ciUtjl",
-    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid0319Rnb1FtiAGiuAS6sozEjmXLCepUfWUCiMpUSUrLHsHPtf8iasM96G3X8pKpDetPl",
-    "https://www.facebook.com/Duy.Tan.University/posts/pfbid0CuEENhsDPL94Vs7ku3rTn3qx76jHm5ZMUZr7fptu1SecKQsLvjp7UVbCJ3SSPCkql"
+    "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid0319Rnb1FtiAGiuAS6sozEjmXLCepUfWUCiMpUSUrLHsHPtf8iasM96G3X8pKpDetPl"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -13564,7 +13568,6 @@
     "author-image:truong du lich - dai hoc duy tan:d673e7ff7d2bbea2d8916f6635a4f5f7",
     "author-text:duy tan university:32da5ff586283218d048db828e5b3d63",
     "author-loose:duy tan university:b29eab4be5b765b3300158f601323fd2",
-    "author-firstline:duy tan university:5d664630d7b3ded2e58b36c094da6969",
     "author-image:duy tan university:88dd765e11e9d40c7799cca3a1abe4bd",
     "author-text:tuyen sinh dai hoc duy tan:7d48aa5343b1af7cbc896e9cccb3dacc",
     "author-loose:tuyen sinh dai hoc duy tan:e76bbc47204f94b5cd4ce0a9c993ffb5",
@@ -13711,9 +13714,6 @@
     "author-image:dtu - truong ngon ngu - xa hoi nhan van:0b03d47e828c6767cbc6874d17a7f82f",
     "author-image:dtu - khoa khoa hoc xa hoi va nhan van:a038de68fe263f57c80137525c323312",
     "author-image:dai hoc duy tan:1fac95bc33234ef59e36960d042b46fe",
-    "author-image:tuoi tre truong cong nghe - dai hoc duy tan:8edea53ec66d3abc019cef155758b59a",
-    "author-image:tuoi tre truong kinh te - dai hoc duy tan:4bf8d78145ee0c8b0726de8ab8bff73f",
-    "author-image:truong du lich - dai hoc duy tan:6c5326b8ec7f341a56820f9ddc41b565",
     "author-image:dtu - truong ngon ngu - xa hoi nhan van:1c72a7f903576d096463a43575e5b4bc",
     "author-image:dtu - khoa khoa hoc xa hoi va nhan van:f720dc8e2725c7c5ee211cf488cc9706",
     "author-text:dai hoc duy tan:231590944f8909547fcb8b567d075ab2",
@@ -13724,26 +13724,13 @@
     "author-loose:dtu - khoa khoa hoc xa hoi va nhan van:741df83ee596c103fa48068d3f4db772",
     "author-firstline:dtu - khoa khoa hoc xa hoi va nhan van:494fae34120414ef2d5fe054403f91cb",
     "author-image:dtu - khoa khoa hoc xa hoi va nhan van:db162ce133eeb97a35cdd1be74f32ca7",
-    "author-text:tuoi tre truong cong nghe - dai hoc duy tan:306d08cf5835a51c48686e769306f9fb",
-    "author-loose:tuoi tre truong cong nghe - dai hoc duy tan:f4ce77b6cc8acdb8fc77ca0b8c3c6c48",
-    "author-firstline:tuoi tre truong cong nghe - dai hoc duy tan:77e1540ff36c6838d5f91d5e6d870ee1",
     "author-image:tuoi tre truong cong nghe - dai hoc duy tan:951a9d120bff591799e6f6502440dfbd",
-    "author-text:tuoi tre truong kinh te - dai hoc duy tan:031f526f7b2fa62804e57531345f045a",
-    "author-loose:tuoi tre truong kinh te - dai hoc duy tan:002e21352f37a93c7317d8b88b95b93d",
-    "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:cd00d17f2270a09896de2b40c03f9f99",
     "author-image:tuoi tre truong kinh te - dai hoc duy tan:52b058429338a2aa1ab3e7378d047d08",
-    "author-text:truong du lich - dai hoc duy tan:1bb1df2a9dc58a06e869f80ba6b5b496",
-    "author-loose:truong du lich - dai hoc duy tan:69671a50bf4f262ad3d86be630d2a118",
-    "author-firstline:truong du lich - dai hoc duy tan:632b83793f01ef8a4c76f5599812369b",
     "author-image:truong du lich - dai hoc duy tan:74a9c0c0f51d7b07fd525d93cc8fda36",
     "author-text:dtu - truong ngon ngu - xa hoi nhan van:36818ea033ae9dfee1c99209f1063976",
     "author-loose:dtu - truong ngon ngu - xa hoi nhan van:4818ea083a8304c4d8cdb78f3b8e679c",
     "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:9456a9e4c010598a74c0c9aaa24e947c",
     "author-image:dtu - truong ngon ngu - xa hoi nhan van:59950cb429c8e212d42dfae33567caae",
-    "author-text:dtu - truong ngon ngu - xa hoi nhan van:1397c546e5890e3771e9594e8a161d12",
-    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:a6a9d0b7c49d536024c2d27ab586a9b7",
-    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:3995b13b4049bdf2c3caf1376139e59d",
-    "author-image:dtu - truong ngon ngu - xa hoi nhan van:34fc048490bda803f3abd16ed9130462",
     "author-text:duy tan university:3121e99c8aef9a6e10cdc41076f3a371",
     "author-loose:duy tan university:3d86c09e805c59b018e22467a787bea9",
     "author-firstline:duy tan university:b94b8fbea8a61db3fceeda8c27f39d0a",
@@ -17204,10 +17191,7 @@
     "uid:19d413731bf8b459edbef47a",
     "uid:0582e598ccb71ca89245b880",
     "uid:6cb765aa9e8381ee06d13b13",
-    "uid:f82517f9fbea2598e190c2ab",
-    "uid:283cf0ff84e87ed739bec269",
     "uid:80c85c3e9dda4efb157acfcc",
-    "uid:dc5f84a080e083c8e0f4956c",
     "uid:8f6ba5a1111c52f33c9be64f",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
@@ -20541,10 +20525,7 @@
     "url:19d413731bf8b459edbef47a8b153ced",
     "url:0582e598ccb71ca89245b88039fcd4ed",
     "url:6cb765aa9e8381ee06d13b13c06b0c9c",
-    "url:f82517f9fbea2598e190c2abd389a7a4",
-    "url:283cf0ff84e87ed739bec269ff24ffd1",
     "url:80c85c3e9dda4efb157acfcc429021ad",
-    "url:dc5f84a080e083c8e0f4956ce8b76692",
     "url:8f6ba5a1111c52f33c9be64f10e96ad2",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
@@ -21809,7 +21790,37 @@
     "legacy-fp:1bb1df2a9dc58a06e869f80ba6b5b496",
     "legacy-fp:36818ea033ae9dfee1c99209f1063976",
     "legacy-fp:1397c546e5890e3771e9594e8a161d12",
-    "legacy-fp:3121e99c8aef9a6e10cdc41076f3a371"
+    "legacy-fp:3121e99c8aef9a6e10cdc41076f3a371",
+    "uid:7deb1ed75677d6dd765f14eb",
+    "url:7deb1ed75677d6dd765f14eb987cf9de",
+    "author-text:duy tan university:bd5462e05d6ba667714bddd808391d3f",
+    "author-loose:duy tan university:7e49e1db72420141e72ba7d332eb88ca",
+    "author-firstline:duy tan university:5d664630d7b3ded2e58b36c094da6969",
+    "author-image:duy tan university:4c750327a1e62117636ddfc4a051b909",
+    "uid:531c621007c17d5da84b0234",
+    "url:531c621007c17d5da84b023488c8574f",
+    "author-text:tuoi tre truong cong nghe - dai hoc duy tan:306d08cf5835a51c48686e769306f9fb",
+    "author-loose:tuoi tre truong cong nghe - dai hoc duy tan:f4ce77b6cc8acdb8fc77ca0b8c3c6c48",
+    "author-firstline:tuoi tre truong cong nghe - dai hoc duy tan:77e1540ff36c6838d5f91d5e6d870ee1",
+    "author-image:tuoi tre truong cong nghe - dai hoc duy tan:8edea53ec66d3abc019cef155758b59a",
+    "uid:f82517f9fbea2598e190c2ab",
+    "url:f82517f9fbea2598e190c2abd389a7a4",
+    "author-text:tuoi tre truong kinh te - dai hoc duy tan:031f526f7b2fa62804e57531345f045a",
+    "author-loose:tuoi tre truong kinh te - dai hoc duy tan:002e21352f37a93c7317d8b88b95b93d",
+    "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:cd00d17f2270a09896de2b40c03f9f99",
+    "author-image:tuoi tre truong kinh te - dai hoc duy tan:4bf8d78145ee0c8b0726de8ab8bff73f",
+    "uid:283cf0ff84e87ed739bec269",
+    "url:283cf0ff84e87ed739bec269ff24ffd1",
+    "author-text:truong du lich - dai hoc duy tan:1bb1df2a9dc58a06e869f80ba6b5b496",
+    "author-loose:truong du lich - dai hoc duy tan:69671a50bf4f262ad3d86be630d2a118",
+    "author-firstline:truong du lich - dai hoc duy tan:632b83793f01ef8a4c76f5599812369b",
+    "author-image:truong du lich - dai hoc duy tan:6c5326b8ec7f341a56820f9ddc41b565",
+    "uid:dc5f84a080e083c8e0f4956c",
+    "url:dc5f84a080e083c8e0f4956ce8b76692",
+    "author-text:dtu - truong ngon ngu - xa hoi nhan van:1397c546e5890e3771e9594e8a161d12",
+    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:a6a9d0b7c49d536024c2d27ab586a9b7",
+    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:3995b13b4049bdf2c3caf1376139e59d",
+    "author-image:dtu - truong ngon ngu - xa hoi nhan van:34fc048490bda803f3abd16ed9130462"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -23070,88 +23081,15 @@
     "5a8ec5fcbed41ca497fa7a1e33035720",
     "231590944f8909547fcb8b567d075ab2",
     "fd2e83234fec3755f30f64ade4677751",
+    "36818ea033ae9dfee1c99209f1063976",
+    "3121e99c8aef9a6e10cdc41076f3a371",
+    "bd5462e05d6ba667714bddd808391d3f",
     "306d08cf5835a51c48686e769306f9fb",
     "031f526f7b2fa62804e57531345f045a",
     "1bb1df2a9dc58a06e869f80ba6b5b496",
-    "36818ea033ae9dfee1c99209f1063976",
-    "1397c546e5890e3771e9594e8a161d12",
-    "3121e99c8aef9a6e10cdc41076f3a371"
+    "1397c546e5890e3771e9594e8a161d12"
   ],
   "records": [
-    {
-      "uid": "28f4a5483693285bf10c621e",
-      "author": "Tuổi trẻ Trường Kinh tế - Đại học Duy Tân",
-      "url": "https://www.facebook.com/dtkt.dtu/posts/pfbid02eYv6BRKuQqGu2d2vdJM4bLDHiBWQpLwz4NqasXZU58hfBYu7jFS49y8QC88vyAbal",
-      "textHash": "91cd246ce8413a2c50ec340b",
-      "keys": [
-        "uid:28f4a5483693285bf10c621e",
-        "url:28f4a5483693285bf10c621ee6cd59f4",
-        "author-text:tuoi tre truong kinh te - dai hoc duy tan:91cd246ce8413a2c50ec340bdafd1b69",
-        "author-loose:tuoi tre truong kinh te - dai hoc duy tan:55e8c46e3acef719b745529ab03c1c14",
-        "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:338966f824ab208f57a39bdf891c1517",
-        "author-image:tuoi tre truong kinh te - dai hoc duy tan:f46b2ab0f6f3938e8e53c2fd8f9010c9"
-      ],
-      "seenAt": "2026-08-04T02:41:28.226Z"
-    },
-    {
-      "uid": "79eac0e3f492c8c7986c808e",
-      "author": "Trường Du lịch - Đại học Duy Tân",
-      "url": "https://www.facebook.com/DuyTanHTi/posts/pfbid02iRLqquJmD5Z1n93g8W45ebTa1GPT4FRfsbzKktF8SFBePYgPJMwYDTwEU4tU56ztl",
-      "textHash": "d63a0f3b73a1809ade2eab78",
-      "keys": [
-        "uid:79eac0e3f492c8c7986c808e",
-        "url:79eac0e3f492c8c7986c808ed9914530",
-        "author-text:truong du lich - dai hoc duy tan:d63a0f3b73a1809ade2eab7830308610",
-        "author-loose:truong du lich - dai hoc duy tan:fa4590a45dfbdc03659fd0423baa5387",
-        "author-firstline:truong du lich - dai hoc duy tan:01b9609f767eb37f6c04ba7473d2119a",
-        "author-image:truong du lich - dai hoc duy tan:0b3e5a478ad92279d304f7ee4e91fdb1"
-      ],
-      "seenAt": "2026-08-04T02:41:28.228Z"
-    },
-    {
-      "uid": "5e6c00a9b466aae64e70477a",
-      "author": "DTU - Trường Ngôn ngữ - Xã hội Nhân văn",
-      "url": "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid0DLp3E6CFzXLNi4VHCXmgKkfthbkDb5uaZoVtCrZPWRxPHXAAzNkxGn73UayUTTU7l",
-      "textHash": "c2175367b7edc3888a5c995d",
-      "keys": [
-        "uid:5e6c00a9b466aae64e70477a",
-        "url:5e6c00a9b466aae64e70477a1c9c65f8",
-        "author-text:dtu - truong ngon ngu - xa hoi nhan van:c2175367b7edc3888a5c995d90675fc4",
-        "author-loose:dtu - truong ngon ngu - xa hoi nhan van:d4f0639183e36a188843a6decb74993d",
-        "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:8419d879cb3d6c96d56a087df2d8f184",
-        "author-image:dtu - truong ngon ngu - xa hoi nhan van:093206b3ab06890343a708294449e274"
-      ],
-      "seenAt": "2026-08-04T02:41:28.230Z"
-    },
-    {
-      "uid": "1a26a43821a96f7c854686f1",
-      "author": "Duy Tan University",
-      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid021kWjDF9VX1f6fd81aSmGfKwrNk3YkN9n4M4mk1rBcG9ptizMLrerFB7rUfa8tcaLl",
-      "textHash": "b36eb8db72b502045563233d",
-      "keys": [
-        "uid:1a26a43821a96f7c854686f1",
-        "url:1a26a43821a96f7c854686f1a21514a4",
-        "author-text:duy tan university:b36eb8db72b502045563233d0d9d339f",
-        "author-loose:duy tan university:b3d8e6ef9d3013ba88216b648f7e469e",
-        "author-firstline:duy tan university:9fc676ea5c549f64888d3960a715bdab",
-        "author-image:duy tan university:9302197205f19cac7753cf966c1bef2a"
-      ],
-      "seenAt": "2026-08-04T04:41:30.640Z"
-    },
-    {
-      "uid": "50a8c0942472c87f5ae9f233",
-      "author": "Đại học Duy Tân",
-      "url": "https://www.facebook.com/daihocduytan.dtu/posts/pfbid02SMzsrKHeEXRujUQHv71Z33yusVQfG4MbnJcpVLR1hTnkasigxWpLJ4KtXHyhEi9fl",
-      "textHash": "c0ebd3201b8aafc9da11d45a",
-      "keys": [
-        "uid:50a8c0942472c87f5ae9f233",
-        "url:50a8c0942472c87f5ae9f233acc524ca",
-        "author-text:dai hoc duy tan:c0ebd3201b8aafc9da11d45abc00055a",
-        "author-loose:dai hoc duy tan:8572fd4c218110cde7d3402806c29366",
-        "author-firstline:dai hoc duy tan:96ffd9ce33d1515fe1e335aafe3eb493"
-      ],
-      "seenAt": "2026-08-04T06:41:30.440Z"
-    },
     {
       "uid": "9c1b5e122b54b391f03ad066",
       "author": "Đại học Duy Tân",
@@ -97581,7 +97519,82 @@
         "author-image:duy tan university:a301c958c781645824c298a10c75955c"
       ],
       "seenAt": "2026-12-27T10:41:23.762Z"
+    },
+    {
+      "uid": "7deb1ed75677d6dd765f14eb",
+      "author": "Duy Tan University",
+      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid0s9BGdA4KKYar8yrtxyTibMXPH6wsFwDKJnTdoooSbkJJ95qPtkdea3bLYftTe7pnl",
+      "textHash": "bd5462e05d6ba667714bddd8",
+      "keys": [
+        "uid:7deb1ed75677d6dd765f14eb",
+        "url:7deb1ed75677d6dd765f14eb987cf9de",
+        "author-text:duy tan university:bd5462e05d6ba667714bddd808391d3f",
+        "author-loose:duy tan university:7e49e1db72420141e72ba7d332eb88ca",
+        "author-firstline:duy tan university:5d664630d7b3ded2e58b36c094da6969",
+        "author-image:duy tan university:4c750327a1e62117636ddfc4a051b909"
+      ],
+      "seenAt": "2026-12-27T14:41:16.827Z"
+    },
+    {
+      "uid": "531c621007c17d5da84b0234",
+      "author": "Tuổi trẻ Trường Công nghệ - Đại học Duy Tân",
+      "url": "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid0FPw42UXhKAuBGeKhs9DquPsDeasGmdFt3ZTDWdUmyVMK9kKLbBTRYJTBLPXnjptol",
+      "textHash": "306d08cf5835a51c48686e76",
+      "keys": [
+        "uid:531c621007c17d5da84b0234",
+        "url:531c621007c17d5da84b023488c8574f",
+        "author-text:tuoi tre truong cong nghe - dai hoc duy tan:306d08cf5835a51c48686e769306f9fb",
+        "author-loose:tuoi tre truong cong nghe - dai hoc duy tan:f4ce77b6cc8acdb8fc77ca0b8c3c6c48",
+        "author-firstline:tuoi tre truong cong nghe - dai hoc duy tan:77e1540ff36c6838d5f91d5e6d870ee1",
+        "author-image:tuoi tre truong cong nghe - dai hoc duy tan:8edea53ec66d3abc019cef155758b59a"
+      ],
+      "seenAt": "2026-12-27T14:41:16.830Z"
+    },
+    {
+      "uid": "f82517f9fbea2598e190c2ab",
+      "author": "Tuổi trẻ Trường Kinh tế - Đại học Duy Tân",
+      "url": "https://www.facebook.com/dtkt.dtu/posts/pfbid03z7tEJqTPh1oyhtdT3x7f7TxZERbHXwswpCHohBAjTkcTdSfvYreCuAJia3ChyF8l",
+      "textHash": "031f526f7b2fa62804e57531",
+      "keys": [
+        "uid:f82517f9fbea2598e190c2ab",
+        "url:f82517f9fbea2598e190c2abd389a7a4",
+        "author-text:tuoi tre truong kinh te - dai hoc duy tan:031f526f7b2fa62804e57531345f045a",
+        "author-loose:tuoi tre truong kinh te - dai hoc duy tan:002e21352f37a93c7317d8b88b95b93d",
+        "author-firstline:tuoi tre truong kinh te - dai hoc duy tan:cd00d17f2270a09896de2b40c03f9f99",
+        "author-image:tuoi tre truong kinh te - dai hoc duy tan:4bf8d78145ee0c8b0726de8ab8bff73f"
+      ],
+      "seenAt": "2026-12-27T14:41:16.833Z"
+    },
+    {
+      "uid": "283cf0ff84e87ed739bec269",
+      "author": "Trường Du lịch - Đại học Duy Tân",
+      "url": "https://www.facebook.com/DuyTanHTi/posts/pfbid0Vphb5KJtUosAbN456C3KuUK6oX7GW8UXTMkXmhek215zWB9RsXtTwWQZAK9gwKVzl",
+      "textHash": "1bb1df2a9dc58a06e869f80b",
+      "keys": [
+        "uid:283cf0ff84e87ed739bec269",
+        "url:283cf0ff84e87ed739bec269ff24ffd1",
+        "author-text:truong du lich - dai hoc duy tan:1bb1df2a9dc58a06e869f80ba6b5b496",
+        "author-loose:truong du lich - dai hoc duy tan:69671a50bf4f262ad3d86be630d2a118",
+        "author-firstline:truong du lich - dai hoc duy tan:632b83793f01ef8a4c76f5599812369b",
+        "author-image:truong du lich - dai hoc duy tan:6c5326b8ec7f341a56820f9ddc41b565"
+      ],
+      "seenAt": "2026-12-27T14:41:16.836Z"
+    },
+    {
+      "uid": "dc5f84a080e083c8e0f4956c",
+      "author": "DTU - Trường Ngôn ngữ - Xã hội Nhân văn",
+      "url": "https://www.facebook.com/ngoaingudaihocduytan/posts/pfbid0319Rnb1FtiAGiuAS6sozEjmXLCepUfWUCiMpUSUrLHsHPtf8iasM96G3X8pKpDetPl",
+      "textHash": "1397c546e5890e3771e9594e",
+      "keys": [
+        "uid:dc5f84a080e083c8e0f4956c",
+        "url:dc5f84a080e083c8e0f4956ce8b76692",
+        "author-text:dtu - truong ngon ngu - xa hoi nhan van:1397c546e5890e3771e9594e8a161d12",
+        "author-loose:dtu - truong ngon ngu - xa hoi nhan van:a6a9d0b7c49d536024c2d27ab586a9b7",
+        "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:3995b13b4049bdf2c3caf1376139e59d",
+        "author-image:dtu - truong ngon ngu - xa hoi nhan van:34fc048490bda803f3abd16ed9130462"
+      ],
+      "seenAt": "2026-12-27T14:41:16.839Z"
     }
   ],
-  "updatedAt": "2026-12-27T12:40:18.856Z"
+  "updatedAt": "2026-12-27T14:41:16.848Z"
 }
