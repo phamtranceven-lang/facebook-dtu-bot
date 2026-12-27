@@ -13740,6 +13740,14 @@
     "author-loose:dtu - truong ngon ngu - xa hoi nhan van:4818ea083a8304c4d8cdb78f3b8e679c",
     "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:9456a9e4c010598a74c0c9aaa24e947c",
     "author-image:dtu - truong ngon ngu - xa hoi nhan van:59950cb429c8e212d42dfae33567caae",
+    "author-text:dtu - truong ngon ngu - xa hoi nhan van:1397c546e5890e3771e9594e8a161d12",
+    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:a6a9d0b7c49d536024c2d27ab586a9b7",
+    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:3995b13b4049bdf2c3caf1376139e59d",
+    "author-image:dtu - truong ngon ngu - xa hoi nhan van:34fc048490bda803f3abd16ed9130462",
+    "author-text:duy tan university:3121e99c8aef9a6e10cdc41076f3a371",
+    "author-loose:duy tan university:3d86c09e805c59b018e22467a787bea9",
+    "author-firstline:duy tan university:b94b8fbea8a61db3fceeda8c27f39d0a",
+    "author-image:duy tan university:a301c958c781645824c298a10c75955c",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -17199,6 +17207,8 @@
     "uid:f82517f9fbea2598e190c2ab",
     "uid:283cf0ff84e87ed739bec269",
     "uid:80c85c3e9dda4efb157acfcc",
+    "uid:dc5f84a080e083c8e0f4956c",
+    "uid:8f6ba5a1111c52f33c9be64f",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -20534,6 +20544,8 @@
     "url:f82517f9fbea2598e190c2abd389a7a4",
     "url:283cf0ff84e87ed739bec269ff24ffd1",
     "url:80c85c3e9dda4efb157acfcc429021ad",
+    "url:dc5f84a080e083c8e0f4956ce8b76692",
+    "url:8f6ba5a1111c52f33c9be64f10e96ad2",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -21796,18 +21808,8 @@
     "legacy-fp:031f526f7b2fa62804e57531345f045a",
     "legacy-fp:1bb1df2a9dc58a06e869f80ba6b5b496",
     "legacy-fp:36818ea033ae9dfee1c99209f1063976",
-    "uid:dc5f84a080e083c8e0f4956c",
-    "url:dc5f84a080e083c8e0f4956ce8b76692",
-    "author-text:dtu - truong ngon ngu - xa hoi nhan van:1397c546e5890e3771e9594e8a161d12",
-    "author-loose:dtu - truong ngon ngu - xa hoi nhan van:a6a9d0b7c49d536024c2d27ab586a9b7",
-    "author-firstline:dtu - truong ngon ngu - xa hoi nhan van:3995b13b4049bdf2c3caf1376139e59d",
-    "author-image:dtu - truong ngon ngu - xa hoi nhan van:34fc048490bda803f3abd16ed9130462",
-    "uid:8f6ba5a1111c52f33c9be64f",
-    "url:8f6ba5a1111c52f33c9be64f10e96ad2",
-    "author-text:duy tan university:3121e99c8aef9a6e10cdc41076f3a371",
-    "author-loose:duy tan university:3d86c09e805c59b018e22467a787bea9",
-    "author-firstline:duy tan university:b94b8fbea8a61db3fceeda8c27f39d0a",
-    "author-image:duy tan university:a301c958c781645824c298a10c75955c"
+    "legacy-fp:1397c546e5890e3771e9594e8a161d12",
+    "legacy-fp:3121e99c8aef9a6e10cdc41076f3a371"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -97581,5 +97583,5 @@
       "seenAt": "2026-12-27T10:41:23.762Z"
     }
   ],
-  "updatedAt": "2026-12-27T10:41:23.771Z"
+  "updatedAt": "2026-12-27T12:40:18.856Z"
 }
