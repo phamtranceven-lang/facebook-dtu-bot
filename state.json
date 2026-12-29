@@ -13793,6 +13793,10 @@
     "author-loose:dtu - khoa khoa hoc xa hoi va nhan van:741df83ee596c103fa48068d3f4db772",
     "author-firstline:dtu - khoa khoa hoc xa hoi va nhan van:494fae34120414ef2d5fe054403f91cb",
     "author-image:dtu - khoa khoa hoc xa hoi va nhan van:919981b29140dcb6a992d23ea316a1d4",
+    "author-text:dai hoc duy tan:cb5eb0bcd4dd8601d01bdbdb0755da57",
+    "author-loose:dai hoc duy tan:016a93d3d7066d30d0c18100ea307b8b",
+    "author-firstline:dai hoc duy tan:8f3cd298c2799dca72eeb000b5979870",
+    "author-image:dai hoc duy tan:472f1f675a71fd22b0ae5c45da12ccde",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -17265,6 +17269,7 @@
     "uid:5e794c08a0bbb3106bf1cbb4",
     "uid:6571d6e848c813fcfaf67b40",
     "uid:3c8700ddc767978028214011",
+    "uid:892221ab0bc57da4f56ebb5c",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -20613,6 +20618,7 @@
     "url:5e794c08a0bbb3106bf1cbb499369224",
     "url:6571d6e848c813fcfaf67b40d1d19ba4",
     "url:3c8700ddc7679780282140111d528a51",
+    "url:892221ab0bc57da4f56ebb5cc1291b41",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -21881,12 +21887,7 @@
     "legacy-fp:1bb1df2a9dc58a06e869f80ba6b5b496",
     "legacy-fp:1397c546e5890e3771e9594e8a161d12",
     "legacy-fp:fd2e83234fec3755f30f64ade4677751",
-    "uid:892221ab0bc57da4f56ebb5c",
-    "url:892221ab0bc57da4f56ebb5cc1291b41",
-    "author-text:dai hoc duy tan:cb5eb0bcd4dd8601d01bdbdb0755da57",
-    "author-loose:dai hoc duy tan:016a93d3d7066d30d0c18100ea307b8b",
-    "author-firstline:dai hoc duy tan:8f3cd298c2799dca72eeb000b5979870",
-    "author-image:dai hoc duy tan:472f1f675a71fd22b0ae5c45da12ccde"
+    "legacy-fp:cb5eb0bcd4dd8601d01bdbdb0755da57"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -97669,5 +97670,5 @@
       "seenAt": "2026-12-28T14:41:11.133Z"
     }
   ],
-  "updatedAt": "2026-12-28T14:41:11.143Z"
+  "updatedAt": "2026-12-29T00:40:16.281Z"
 }
