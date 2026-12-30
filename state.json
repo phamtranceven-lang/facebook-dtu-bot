@@ -13882,6 +13882,10 @@
     "author-loose:dtu - khoa khoa hoc xa hoi va nhan van:94a56ce7c56473cb45c8e7e56d447049",
     "author-firstline:dtu - khoa khoa hoc xa hoi va nhan van:59c5e3a2d7750073aa7ae2696f5c3921",
     "author-image:dtu - khoa khoa hoc xa hoi va nhan van:f0ce3c14fe64f8dea4a9de5579e5d17a",
+    "author-text:tuyen sinh dai hoc duy tan:f584c91400ca18977d16df1c72465636",
+    "author-loose:tuyen sinh dai hoc duy tan:87049c192379e5718be37374ef2007e7",
+    "author-firstline:tuyen sinh dai hoc duy tan:501559131b8b36039d2347b5e81bd04c",
+    "author-image:tuyen sinh dai hoc duy tan:9a071e5e0b5d50be30aa795f2fa8aa60",
     "uid:4fd54abd7f47424790ac8fb1",
     "uid:bdbde84fbc8b7313528c1966",
     "uid:c12d847cc7b67d6f5b2ff3fe",
@@ -17374,6 +17378,7 @@
     "uid:faa9f18911ec8946ff43e584",
     "uid:c74d70d2c1a39ece6bf302cf",
     "uid:2ea665ed537e2bf0cc2d1dbd",
+    "uid:8e670a52f5b446d7eea4fa17",
     "url:27552d8cab8e190be60d658f85302a80",
     "url:41e616e56b3f8540320142076a6d2e2d",
     "url:3b6adf27cc503f54bf60ee04d3f8d3da",
@@ -20742,6 +20747,7 @@
     "url:faa9f18911ec8946ff43e584efd55ab3",
     "url:c74d70d2c1a39ece6bf302cf6c39b38f",
     "url:2ea665ed537e2bf0cc2d1dbd681bcc7e",
+    "url:8e670a52f5b446d7eea4fa1705a1ceed",
     "legacy-fp:text:feb4ad672c76949c3474cbc5",
     "legacy-fp:text:9f5df0b2ea93dc301ece7060",
     "legacy-fp:text:e185de7f65836ac94834e765",
@@ -22021,12 +22027,7 @@
     "legacy-fp:976d41dc3e3824af2ace570c31f8cb8d",
     "legacy-fp:8cee493ac85607f20d9e13d5accb3945",
     "legacy-fp:576ed0491d4ffb2cf99902646738396b",
-    "uid:8e670a52f5b446d7eea4fa17",
-    "url:8e670a52f5b446d7eea4fa1705a1ceed",
-    "author-text:tuyen sinh dai hoc duy tan:f584c91400ca18977d16df1c72465636",
-    "author-loose:tuyen sinh dai hoc duy tan:87049c192379e5718be37374ef2007e7",
-    "author-firstline:tuyen sinh dai hoc duy tan:501559131b8b36039d2347b5e81bd04c",
-    "author-image:tuyen sinh dai hoc duy tan:9a071e5e0b5d50be30aa795f2fa8aa60"
+    "legacy-fp:f584c91400ca18977d16df1c72465636"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -97819,5 +97820,5 @@
       "seenAt": "2026-12-30T12:41:33.539Z"
     }
   ],
-  "updatedAt": "2026-12-30T12:41:33.548Z"
+  "updatedAt": "2026-12-30T14:40:21.223Z"
 }
