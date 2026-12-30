@@ -3493,7 +3493,8 @@
     "5f56d93958add2b291d63a79",
     "faa9f18911ec8946ff43e584",
     "c74d70d2c1a39ece6bf302cf",
-    "2ea665ed537e2bf0cc2d1dbd"
+    "2ea665ed537e2bf0cc2d1dbd",
+    "8e670a52f5b446d7eea4fa17"
   ],
   "urls": [
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid027gH68VCGmneBLWopUCdVd9cMhXdn2WdHGyeF4GT7g1PfiwTbrNEmTXFkndxCgHXFl",
@@ -6863,7 +6864,8 @@
     "https://www.facebook.com/TuoitreTruongCongNgheDhDuyTan/posts/pfbid0FDn3jLFxVd8YH9HTirNXkW6ZxUjsC4UYq3GCJ5XozeHrVSfGdwGpXRzPubWXig3Ql",
     "https://www.facebook.com/dtkt.dtu/posts/pfbid03kMsjiJFmwAtasapMtdPZbnRF8o8s4okYXvshFj6NxHGkmPWmbonYVYfXDbSTdYGl",
     "https://www.facebook.com/DuyTanHTi/posts/pfbid031FsdM8z6gWAwboxZP1boFzWqKgYk53k2vA6tTfLoMgg4CveF1bdApdceM6oUrbYyl",
-    "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid02eciH3VadthyhJdRL2hS6JQLoje7v34TYgkRkhfimwafj9ccSSk3Mcfnm3P1Wgho9l"
+    "https://www.facebook.com/KhoaKhoaHocXaHoiVaNhanVanDaiHocDuyTan/posts/pfbid02eciH3VadthyhJdRL2hS6JQLoje7v34TYgkRkhfimwafj9ccSSk3Mcfnm3P1Wgho9l",
+    "https://www.facebook.com/tuyensinhDTU/posts/pfbid02XF9wN3nyKpZD5tf6uS6JJyz9Xe68qtUuhdie9oVZyuGeZgvBGgx3GSoVWbz8Y21ml"
   ],
   "keys": [
     "author-image:duy tan university:a5e2925fbc57f81cc31b4626cb629f04",
@@ -22018,7 +22020,13 @@
     "legacy-fp:306d08cf5835a51c48686e769306f9fb",
     "legacy-fp:976d41dc3e3824af2ace570c31f8cb8d",
     "legacy-fp:8cee493ac85607f20d9e13d5accb3945",
-    "legacy-fp:576ed0491d4ffb2cf99902646738396b"
+    "legacy-fp:576ed0491d4ffb2cf99902646738396b",
+    "uid:8e670a52f5b446d7eea4fa17",
+    "url:8e670a52f5b446d7eea4fa1705a1ceed",
+    "author-text:tuyen sinh dai hoc duy tan:f584c91400ca18977d16df1c72465636",
+    "author-loose:tuyen sinh dai hoc duy tan:87049c192379e5718be37374ef2007e7",
+    "author-firstline:tuyen sinh dai hoc duy tan:501559131b8b36039d2347b5e81bd04c",
+    "author-image:tuyen sinh dai hoc duy tan:9a071e5e0b5d50be30aa795f2fa8aa60"
   ],
   "fingerprints": [
     "text:feb4ad672c76949c3474cbc5",
@@ -23299,24 +23307,10 @@
     "306d08cf5835a51c48686e769306f9fb",
     "976d41dc3e3824af2ace570c31f8cb8d",
     "8cee493ac85607f20d9e13d5accb3945",
-    "576ed0491d4ffb2cf99902646738396b"
+    "576ed0491d4ffb2cf99902646738396b",
+    "f584c91400ca18977d16df1c72465636"
   ],
   "records": [
-    {
-      "uid": "530327a42c929f5bc54119a8",
-      "author": "Duy Tan University",
-      "url": "https://www.facebook.com/Duy.Tan.University/posts/pfbid03g23PrukVWCmsCATvio8beU2pxxyr35ott1vQpFZBqC4XTbddyrDcemqVPEe7xXnl",
-      "textHash": "964f27b4210864871ddcf615",
-      "keys": [
-        "uid:530327a42c929f5bc54119a8",
-        "url:530327a42c929f5bc54119a8f11c6cd0",
-        "author-text:duy tan university:964f27b4210864871ddcf6158a441e9a",
-        "author-loose:duy tan university:1d5c3a7a92ac0df38e3ad60967d7ea3d",
-        "author-firstline:duy tan university:1191ef6a6246459a12e6621c6cd4c4ed",
-        "author-image:duy tan university:5825dff277c7da8a2653cba265b4b982"
-      ],
-      "seenAt": "2026-08-05T12:41:15.280Z"
-    },
     {
       "uid": "654b9e8699b871dff3840d72",
       "author": "Tuyển sinh Đại học Duy Tân",
@@ -97808,7 +97802,22 @@
         "author-image:dtu - khoa khoa hoc xa hoi va nhan van:f0ce3c14fe64f8dea4a9de5579e5d17a"
       ],
       "seenAt": "2026-12-30T08:41:18.740Z"
+    },
+    {
+      "uid": "8e670a52f5b446d7eea4fa17",
+      "author": "Tuyển sinh Đại học Duy Tân",
+      "url": "https://www.facebook.com/tuyensinhDTU/posts/pfbid02XF9wN3nyKpZD5tf6uS6JJyz9Xe68qtUuhdie9oVZyuGeZgvBGgx3GSoVWbz8Y21ml",
+      "textHash": "f584c91400ca18977d16df1c",
+      "keys": [
+        "uid:8e670a52f5b446d7eea4fa17",
+        "url:8e670a52f5b446d7eea4fa1705a1ceed",
+        "author-text:tuyen sinh dai hoc duy tan:f584c91400ca18977d16df1c72465636",
+        "author-loose:tuyen sinh dai hoc duy tan:87049c192379e5718be37374ef2007e7",
+        "author-firstline:tuyen sinh dai hoc duy tan:501559131b8b36039d2347b5e81bd04c",
+        "author-image:tuyen sinh dai hoc duy tan:9a071e5e0b5d50be30aa795f2fa8aa60"
+      ],
+      "seenAt": "2026-12-30T12:41:33.539Z"
     }
   ],
-  "updatedAt": "2026-12-30T10:40:18.433Z"
+  "updatedAt": "2026-12-30T12:41:33.548Z"
 }
